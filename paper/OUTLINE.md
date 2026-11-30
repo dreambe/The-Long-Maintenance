@@ -6,7 +6,7 @@
 
 英文工作题：*The Long Maintenance: Direction Formation under Energy, Damage, and Uncertainty*
 
-状态：提纲与假设已拟定，待确认后写全文。本文件的结果是算例推导和论证计划；没有运行仿真，没有实测主体，也没有证明某种硅基生命可行。
+状态：全文初稿已完成，见[科学文章](ARTICLE.md)。本文件保留论证结构；没有运行仿真，没有实测主体，也没有证明某种硅基生命可行。
 
 ## 拟研究的问题
 
