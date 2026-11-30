@@ -3,29 +3,18 @@
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 101,
-  "finished_chapters": 98,
-  "hanzi_all_written_prose": 835133,
-  "hanzi_in_finished_chapters": 826735,
-  "remaining_hanzi_at_least": 173266,
+  "draft_files": 109,
+  "finished_chapters": 109,
+  "hanzi_all_written_prose": 920934,
+  "hanzi_in_finished_chapters": 920934,
+  "remaining_hanzi_at_least": 79067,
   "missing_finished_chapters": [
-    79,
-    80,
-    89,
-    90,
-    95,
-    96,
-    97,
     98,
     99,
     100,
-    106,
-    107,
     108,
     109,
     110,
-    114,
-    115,
     116,
     117,
     118,
@@ -47,25 +36,25 @@
       "chapter": 2,
       "title": "第二章　接触点",
       "path": "novel/volumes/01-readings/ch002.md",
-      "hanzi": 8845,
+      "hanzi": 8847,
       "draft_finished": true,
-      "sha256": "a9cbaab384dadc5306ac16bc376c0edda5033cf73974cdb8cf663945cca9b5c5"
+      "sha256": "a43d2295017173c7d819ccf42ef61efb4e02e0384367e43bf842dd36ddef81b2"
     },
     {
       "chapter": 3,
       "title": "第三章　未命名的周期",
       "path": "novel/volumes/01-readings/ch003.md",
-      "hanzi": 7956,
+      "hanzi": 7963,
       "draft_finished": true,
-      "sha256": "66db6d33f34a0469307d21f791021ab795c074bad0b24591aaa6e810e980e834"
+      "sha256": "6a7b254b106e25f09dffb2879ecbb430f0223c2e4d04e797e68f229fc6970c00"
     },
     {
       "chapter": 4,
       "title": "第四章　回程",
       "path": "novel/volumes/01-readings/ch004.md",
-      "hanzi": 9126,
+      "hanzi": 9125,
       "draft_finished": true,
-      "sha256": "1a09bcc531c36855729cbea628364005e3bc6e909add83f5a051e0bbd499e020"
+      "sha256": "b26dfe403625c40effef5a3405682d1a2fdee90ddf21297425ab498df2948571"
     },
     {
       "chapter": 5,
@@ -87,9 +76,9 @@
       "chapter": 7,
       "title": "第七章　七号缝",
       "path": "novel/volumes/01-readings/ch007.md",
-      "hanzi": 8984,
+      "hanzi": 8986,
       "draft_finished": true,
-      "sha256": "06ead6b106d3f19f0040a93709f682e9b10a31b96e767527eb19589664fda9c4"
+      "sha256": "e3b0a5bd969dbd09e567e3d47a17f1204e52bf7626f4f8c7cae0cabfc59a3ff7"
     },
     {
       "chapter": 8,
@@ -103,17 +92,17 @@
       "chapter": 9,
       "title": "第九章　封接",
       "path": "novel/volumes/01-readings/ch009.md",
-      "hanzi": 9393,
+      "hanzi": 9394,
       "draft_finished": true,
-      "sha256": "dd0505fa5837f49f257f531449b598f1dc41a7bd05ab110480c5e6a40af81bc5"
+      "sha256": "224a943867c5e90d7b4d65ddcc1f4f6a7fe463c8bfe3d9c3173f83364b667871"
     },
     {
       "chapter": 10,
       "title": "第十章　回流",
       "path": "novel/volumes/01-readings/ch010.md",
-      "hanzi": 9123,
+      "hanzi": 9125,
       "draft_finished": true,
-      "sha256": "ffac67f9efd3a2134bbec960db8004781ff709b6bed6a30231f4e2c9979b958b"
+      "sha256": "db2641a3d95bd7b4c2878a29299063ea8d06ea69c8358438e6059da2d811709a"
     },
     {
       "chapter": 11,
@@ -239,9 +228,9 @@
       "chapter": 26,
       "title": "第二十六章　校验件",
       "path": "novel/volumes/03-distance/ch026.md",
-      "hanzi": 8932,
+      "hanzi": 8933,
       "draft_finished": true,
-      "sha256": "9cb89dd2a8bc2c2e221664654a783f5453d9eb15bd154a013d138b3d9605b2a4"
+      "sha256": "3839a39c87ca32f0fb831693005249a61076db5a9c65b7996f49f862735b8b58"
     },
     {
       "chapter": 27,
@@ -639,9 +628,9 @@
       "chapter": 76,
       "title": "第076章 大而缓慢",
       "path": "novel/volumes/08-slower-core/ch076.md",
-      "hanzi": 9052,
+      "hanzi": 9053,
       "draft_finished": true,
-      "sha256": "a79481415a7c2cb8e03782e16142e52621bb1a534abdcdda5b56ea07595bf9d2"
+      "sha256": "e719ada4a1b1cf8f09d372d485b8a55848d25502e6ff334359eacb01426af151"
     },
     {
       "chapter": 77,
@@ -663,9 +652,17 @@
       "chapter": 79,
       "title": "第079章 切断",
       "path": "novel/volumes/08-slower-core/ch079.md",
-      "hanzi": 4426,
-      "draft_finished": false,
-      "sha256": "231fc95a0376493d0a269bc100e47604810f710c9a237160127b5cc3bea00906"
+      "hanzi": 8516,
+      "draft_finished": true,
+      "sha256": "48454c14e017f116e1ec67fd328861a1cc30953adbbf56742c2fcfe36c969b3b"
+    },
+    {
+      "chapter": 80,
+      "title": "第080章 修改的索引",
+      "path": "novel/volumes/08-slower-core/ch080.md",
+      "hanzi": 8739,
+      "draft_finished": true,
+      "sha256": "8e91de0b749815e9ace5abae6b495daa451a29e703dc09e4210553d1f04ee12d"
     },
     {
       "chapter": 81,
@@ -727,17 +724,25 @@
       "chapter": 88,
       "title": "第088章 可修改的理由",
       "path": "novel/volumes/09-unsettled-account/ch088.md",
-      "hanzi": 8595,
+      "hanzi": 8757,
       "draft_finished": true,
-      "sha256": "89b4414994421deb790faa0c2eff1f7a4234356df431e9820b6b04a507fc051f"
+      "sha256": "aec5a2228c3ec231a1e0da587def508402c6dc8004c0f21ba6554c2b656dda23"
     },
     {
       "chapter": 89,
       "title": "第089章 配额",
       "path": "novel/volumes/09-unsettled-account/ch089.md",
-      "hanzi": 2138,
-      "draft_finished": false,
-      "sha256": "431b0f6b82ece2ca2cd276fcf884d4a3d8f3cf5e91f7a156c90cc5ec0a55307b"
+      "hanzi": 8731,
+      "draft_finished": true,
+      "sha256": "e676c3d19b10b6444c236363b601c0b053edf0dd6a422be297e514d17b8d48db"
+    },
+    {
+      "chapter": 90,
+      "title": "第090章 空白的账目",
+      "path": "novel/volumes/09-unsettled-account/ch090.md",
+      "hanzi": 8871,
+      "draft_finished": true,
+      "sha256": "878608130c4b6d064215f5c30f82080256cb3aeaf7a27cf357af24e12aec80d1"
     },
     {
       "chapter": 91,
@@ -775,17 +780,33 @@
       "chapter": 95,
       "title": "第095章 缩小的工作集",
       "path": "novel/volumes/10-migration-table/ch095.md",
-      "hanzi": 1834,
-      "draft_finished": false,
-      "sha256": "16c95cb7b02492605f12564a22e82c2c2395c81cdcdbd66718e568ab447b24a1"
+      "hanzi": 9237,
+      "draft_finished": true,
+      "sha256": "829670b35476f31086acb5b57e71c35fb214ec1ec2410ac902e0d82e08351cfa"
+    },
+    {
+      "chapter": 96,
+      "title": "第九十六章　可拆与不可拆",
+      "path": "novel/volumes/10-migration-table/ch096.md",
+      "hanzi": 9062,
+      "draft_finished": true,
+      "sha256": "6db2c9b7562af4a3a530cbf00996f953b4c281fc8b8f98ab5e3e52fb39f571dc"
+    },
+    {
+      "chapter": 97,
+      "title": "第九十七章　留下的结构",
+      "path": "novel/volumes/10-migration-table/ch097.md",
+      "hanzi": 8088,
+      "draft_finished": true,
+      "sha256": "7326c73fc430ea22841058c9589f11e4db197e70c9b63fa6c7a5c36721fc511b"
     },
     {
       "chapter": 101,
       "title": "第101章 散热面积",
       "path": "novel/volumes/11-heat-must-leave/ch101.md",
-      "hanzi": 7225,
+      "hanzi": 7296,
       "draft_finished": true,
-      "sha256": "e022779f7e22d4e92886a1678427f6316c00fbd5d807c76c19a865462cd7b22c"
+      "sha256": "08bd02acdd9412c3ac75e413e0f931f6c8e17e3fe4ac3faf875253f10185c20e"
     },
     {
       "chapter": 102,
@@ -820,6 +841,22 @@
       "sha256": "d0273a2ef4ed190fb43a9cc157e9af31950762b9977d61e433881c0504309c1c"
     },
     {
+      "chapter": 106,
+      "title": "第106章 轨道上的磨损",
+      "path": "novel/volumes/11-heat-must-leave/ch106.md",
+      "hanzi": 8071,
+      "draft_finished": true,
+      "sha256": "3adca05ca1f7dceea9f61113ee618a3833772b16220fda4826434c4732458908"
+    },
+    {
+      "chapter": 107,
+      "title": "第107章 远处的材料",
+      "path": "novel/volumes/11-heat-must-leave/ch107.md",
+      "hanzi": 8125,
+      "draft_finished": true,
+      "sha256": "13849e2a0b90dd30a046b5aec896bc853a6d269f995bfdc198ec2e7d916cf314"
+    },
+    {
       "chapter": 111,
       "title": "第111章 发起者之后",
       "path": "novel/volumes/12-next-calibration/ch111.md",
@@ -839,9 +876,25 @@
       "chapter": 113,
       "title": "第113章 慢支系",
       "path": "novel/volumes/12-next-calibration/ch113.md",
-      "hanzi": 6853,
+      "hanzi": 6959,
       "draft_finished": true,
-      "sha256": "90b7f651eb145dbf2fd5197550de27df293fe40d8fceecbd20c73efc96864b31"
+      "sha256": "fb9f6cc69ed11537999a72b19698bad493a0874df20d161953993d7b0fedff8f"
+    },
+    {
+      "chapter": 114,
+      "title": "第114章 断续的记录",
+      "path": "novel/volumes/12-next-calibration/ch114.md",
+      "hanzi": 8166,
+      "draft_finished": true,
+      "sha256": "a231ed5568aa9e5338cdb5294f242031aa8507286c42174fdfa16068ca915cea"
+    },
+    {
+      "chapter": 115,
+      "title": "第115章 传来的旧版本",
+      "path": "novel/volumes/12-next-calibration/ch115.md",
+      "hanzi": 8239,
+      "draft_finished": true,
+      "sha256": "2c0fb62d01a55bd8a1f51645c4607db4cbe800f9518795c6d5de985bc9066577"
     }
   ]
 }
