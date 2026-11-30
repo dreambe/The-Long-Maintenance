@@ -3,27 +3,12 @@
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 21,
-  "finished_chapters": 20,
-  "hanzi_all_written_prose": 178594,
-  "hanzi_in_finished_chapters": 175270,
-  "remaining_hanzi_at_least": 824731,
+  "draft_files": 36,
+  "finished_chapters": 35,
+  "hanzi_all_written_prose": 308005,
+  "hanzi_in_finished_chapters": 302339,
+  "remaining_hanzi_at_least": 697662,
   "missing_finished_chapters": [
-    7,
-    8,
-    9,
-    10,
-    17,
-    18,
-    19,
-    20,
-    27,
-    28,
-    29,
-    30,
-    33,
-    34,
-    35,
     36,
     37,
     38,
@@ -162,6 +147,38 @@
       "sha256": "c2f4002566ec2271e00ff7b5740d050efee3b28b40d3277a2adf0e09bab0548a"
     },
     {
+      "chapter": 7,
+      "title": "第七章　七号缝",
+      "path": "novel/volumes/01-readings/ch007.md",
+      "hanzi": 8983,
+      "draft_finished": true,
+      "sha256": "38f03339c0b6ee0fa347b72b61ccbcb33cd433e194eeecfd6448fecd4fc22017"
+    },
+    {
+      "chapter": 8,
+      "title": "第八章　负载",
+      "path": "novel/volumes/01-readings/ch008.md",
+      "hanzi": 9995,
+      "draft_finished": true,
+      "sha256": "2de2c5e08d49edfa934e86f702d3b3c09085d83ae282c0dbe0b855a88595250e"
+    },
+    {
+      "chapter": 9,
+      "title": "第九章　封接",
+      "path": "novel/volumes/01-readings/ch009.md",
+      "hanzi": 9390,
+      "draft_finished": true,
+      "sha256": "aacbd402860a101b3a3fec1cec49b43202574bbca27e97826d3b8ca85b304de0"
+    },
+    {
+      "chapter": 10,
+      "title": "第十章　回流",
+      "path": "novel/volumes/01-readings/ch010.md",
+      "hanzi": 9123,
+      "draft_finished": true,
+      "sha256": "343e45a986041cc3e03d1131b7051367b81b3b2229c8afa9b23b48e79de708da"
+    },
+    {
       "chapter": 11,
       "title": "第十一章　沉积",
       "path": "novel/volumes/02-repetition/ch011.md",
@@ -213,33 +230,57 @@
       "chapter": 17,
       "title": "第十七章　旧件",
       "path": "novel/volumes/02-repetition/ch017.md",
-      "hanzi": 3324,
-      "draft_finished": false,
-      "sha256": "5f528d1b01312bef08adb0b621d55075b04a1308e3eb877e0fd1cd7079a8d139"
+      "hanzi": 7582,
+      "draft_finished": true,
+      "sha256": "d8c3ab9d1f4656cd3b31c4f147b96702d434caa00fcab0dea6e856adedefa33c"
+    },
+    {
+      "chapter": 18,
+      "title": "第十八章　替换件",
+      "path": "novel/volumes/02-repetition/ch018.md",
+      "hanzi": 7533,
+      "draft_finished": true,
+      "sha256": "afba31d3be8017d360670f9cc504f2dfd606e89f8f7312015fb2646221613129"
+    },
+    {
+      "chapter": 19,
+      "title": "第十九章　最长的一段",
+      "path": "novel/volumes/02-repetition/ch019.md",
+      "hanzi": 7158,
+      "draft_finished": true,
+      "sha256": "7d2604c938496395c92513ec93f4b6bfdea7f60958dd471252ddedcc25773417"
+    },
+    {
+      "chapter": 20,
+      "title": "第二十章　一个周期",
+      "path": "novel/volumes/02-repetition/ch020.md",
+      "hanzi": 6796,
+      "draft_finished": true,
+      "sha256": "fd27a8318b5a19ad2283eaa6b51257c1b5be23ff20215fba61b66403933529a5"
     },
     {
       "chapter": 21,
       "title": "第二十一章　余电",
       "path": "novel/volumes/03-distance/ch021.md",
-      "hanzi": 9203,
+      "hanzi": 9481,
       "draft_finished": true,
-      "sha256": "7671abae226d054a3c8e87da5505c843394ab9c0023339815377930f95a8e158"
+      "sha256": "1bc0f9736f681a39f6a64fee8dd4731c72027b1bcd9c917ed0330fa52779488b"
     },
     {
       "chapter": 22,
       "title": "第二十二章　第二地点",
       "path": "novel/volumes/03-distance/ch022.md",
-      "hanzi": 9593,
+      "hanzi": 9619,
       "draft_finished": true,
-      "sha256": "b714cd9b9ca8b8e7d1205b585a5792e36916e473a31d35f00b460da0d3827169"
+      "sha256": "d0302102129e4a76bebe585cd3c8b1d7cc8c15a62e9580894f3a8f3616cf414f"
     },
     {
       "chapter": 23,
       "title": "第二十三章　线路",
       "path": "novel/volumes/03-distance/ch023.md",
-      "hanzi": 8417,
+      "hanzi": 8422,
       "draft_finished": true,
-      "sha256": "e1fbc27aee1c3cc88775da3c044da124c7d8c0fd1db4fe2a6ed4d50688d6ea0f"
+      "sha256": "afef2b282cb598269ef35d339fdc82e924dc46b65aa3d4cecff1a8bee1f2bfa1"
     },
     {
       "chapter": 24,
@@ -253,17 +294,49 @@
       "chapter": 25,
       "title": "第二十五章　过期读数",
       "path": "novel/volumes/03-distance/ch025.md",
-      "hanzi": 8798,
+      "hanzi": 8807,
       "draft_finished": true,
-      "sha256": "f4c7d05a547be02c7d69adcf7414770393eff09a06a142b52e1e99a8237a0799"
+      "sha256": "5f074dbfc67a48acff79699b5d3480673718df55d653070c8812c357a838b23c"
     },
     {
       "chapter": 26,
       "title": "第二十六章　校验件",
       "path": "novel/volumes/03-distance/ch026.md",
-      "hanzi": 8927,
+      "hanzi": 8932,
       "draft_finished": true,
-      "sha256": "12201b2e270ba78493ff32976900eea88819bd8b525e43b5b07c77830cd523e5"
+      "sha256": "9cb89dd2a8bc2c2e221664654a783f5453d9eb15bd154a013d138b3d9605b2a4"
+    },
+    {
+      "chapter": 27,
+      "title": "第二十七章　中断的序列",
+      "path": "novel/volumes/03-distance/ch027.md",
+      "hanzi": 9089,
+      "draft_finished": true,
+      "sha256": "7278605d14cdc09de48385fa2fc229ac971e99cb3d4b5afc59453bc708ff7ae1"
+    },
+    {
+      "chapter": 28,
+      "title": "第二十八章　异地负荷",
+      "path": "novel/volumes/03-distance/ch028.md",
+      "hanzi": 9363,
+      "draft_finished": true,
+      "sha256": "e5d58ebfe9a8783933e27658ba7f5e90daadf6161380a8fb1fd5379bc6a9a753"
+    },
+    {
+      "chapter": 29,
+      "title": "第二十九章　同一张图",
+      "path": "novel/volumes/03-distance/ch029.md",
+      "hanzi": 9261,
+      "draft_finished": true,
+      "sha256": "385aa02a8b4eaa5a8dee1a66a82c127cc4bd4c159de3dbb8511a6907cf3b7a06"
+    },
+    {
+      "chapter": 30,
+      "title": "第三十章　另一处温差",
+      "path": "novel/volumes/03-distance/ch030.md",
+      "hanzi": 8935,
+      "draft_finished": true,
+      "sha256": "eff91beef3585491fcc7fd16d198cb19e20d960ae9c9da797302ed0e41136c21"
     },
     {
       "chapter": 31,
@@ -280,6 +353,38 @@
       "hanzi": 8699,
       "draft_finished": true,
       "sha256": "033962e02e9265b3dbd2e83f7fa227964ac650df86577ec21601b97c4cf6bcab"
+    },
+    {
+      "chapter": 33,
+      "title": "第033章　同时失压",
+      "path": "novel/volumes/04-common-ground/ch033.md",
+      "hanzi": 7850,
+      "draft_finished": true,
+      "sha256": "302ff45e5c82817da519ccdae8ec3ea4c8115f989cabff2e060e3cc90e9441f9"
+    },
+    {
+      "chapter": 34,
+      "title": "第034章　清单之外",
+      "path": "novel/volumes/04-common-ground/ch034.md",
+      "hanzi": 7560,
+      "draft_finished": true,
+      "sha256": "ca467f0b258fc0d01b208d46a4450c1ff0c20258fab56d118942680c7043dd3d"
+    },
+    {
+      "chapter": 35,
+      "title": "第035章　保全",
+      "path": "novel/volumes/04-common-ground/ch035.md",
+      "hanzi": 8128,
+      "draft_finished": true,
+      "sha256": "8337e8bba4681b9b63879f8d7340738c6c9e40c0b20eb6b18ce056763202814f"
+    },
+    {
+      "chapter": 41,
+      "title": "第四十一章　错开的窗口",
+      "path": "novel/volumes/05-second-position/ch041.md",
+      "hanzi": 5666,
+      "draft_finished": false,
+      "sha256": "625f4baa634bd2706057df2bdd9bec971942ec5a2f0bd65aa1f9751870ea7ce6"
     }
   ]
 }
