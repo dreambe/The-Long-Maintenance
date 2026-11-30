@@ -1,20 +1,14 @@
 {
-  "status": "未完稿",
+  "status": "全书初稿达到篇幅和章节门槛，仍须文学与连续性审校",
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 115,
-  "finished_chapters": 115,
-  "hanzi_all_written_prose": 969486,
-  "hanzi_in_finished_chapters": 969486,
-  "remaining_hanzi_at_least": 30515,
-  "missing_finished_chapters": [
-    99,
-    100,
-    110,
-    119,
-    120
-  ],
+  "draft_files": 120,
+  "finished_chapters": 120,
+  "hanzi_all_written_prose": 1008977,
+  "hanzi_in_finished_chapters": 1008977,
+  "remaining_hanzi_at_least": 0,
+  "missing_finished_chapters": [],
   "duplicate_chapter_numbers": [],
   "repeated_long_paragraph_locations": [],
   "chapters": [
@@ -803,6 +797,22 @@
       "sha256": "08d58c24474b9610a0b54a1e86b7d39e9fd36b77b7acdc76d16d3cf1852f5b84"
     },
     {
+      "chapter": 99,
+      "title": "第九十九章　不能回去核对",
+      "path": "novel/volumes/10-migration-table/ch099.md",
+      "hanzi": 7416,
+      "draft_finished": true,
+      "sha256": "060b1ad78ce2c3a8511a2d579f0942cd9396571d5dffe1bc3a3c6c246ea8b11b"
+    },
+    {
+      "chapter": 100,
+      "title": "第一百章　迁移表",
+      "path": "novel/volumes/10-migration-table/ch100.md",
+      "hanzi": 7465,
+      "draft_finished": true,
+      "sha256": "b0982104b5234b84d552c5d93155535f614a04f3033be0c352cf27c409039a9b"
+    },
+    {
       "chapter": 101,
       "title": "第101章 散热面积",
       "path": "novel/volumes/11-heat-must-leave/ch101.md",
@@ -838,9 +848,9 @@
       "chapter": 105,
       "title": "第105章 返回的时差",
       "path": "novel/volumes/11-heat-must-leave/ch105.md",
-      "hanzi": 8416,
+      "hanzi": 8638,
       "draft_finished": true,
-      "sha256": "d0273a2ef4ed190fb43a9cc157e9af31950762b9977d61e433881c0504309c1c"
+      "sha256": "c58fbce341580d4cbadc1d0d20fd3f3d332f88a12ba5f0a6157bdba95e5f7bda"
     },
     {
       "chapter": 106,
@@ -875,12 +885,20 @@
       "sha256": "c74ecff90d5135106aba9773aebe0a1c49aa2a79e4be103252e125cf0211cc39"
     },
     {
+      "chapter": 110,
+      "title": "第110章 热必须离开",
+      "path": "novel/volumes/11-heat-must-leave/ch110.md",
+      "hanzi": 7950,
+      "draft_finished": true,
+      "sha256": "eb601ad233c66c026d3b218f484033e53177d3233133a47a0e3b153cf7cc6d20"
+    },
+    {
       "chapter": 111,
       "title": "第111章 发起者之后",
       "path": "novel/volumes/12-next-calibration/ch111.md",
-      "hanzi": 7231,
+      "hanzi": 7233,
       "draft_finished": true,
-      "sha256": "ed7aeb0e3e1ce28f9b59e02a65bd72c390b99bc0e8385f4de9ea79d7a59b616c"
+      "sha256": "b824cc786d71cc77c448730e9b1e225b9f2853b189c1125480b5ce0c19feca00"
     },
     {
       "chapter": 112,
@@ -937,6 +955,22 @@
       "hanzi": 8408,
       "draft_finished": true,
       "sha256": "f1c86d33bd772fc3a13040958cf28b0a235b7a03c828b52c6d4bca61b2bf5b6b"
+    },
+    {
+      "chapter": 119,
+      "title": "第119章 来源校验",
+      "path": "novel/volumes/12-next-calibration/ch119.md",
+      "hanzi": 8495,
+      "draft_finished": true,
+      "sha256": "0a805ad0b8c668a3532dcda5e40cea9d9485b5cd1e704ac3b9d4b47ec3860fe5"
+    },
+    {
+      "chapter": 120,
+      "title": "第120章 下一次校准",
+      "path": "novel/volumes/12-next-calibration/ch120.md",
+      "hanzi": 7941,
+      "draft_finished": true,
+      "sha256": "859bf1525a0cd6c1cffb0d2b7bb41f3e2fb510b0758660983e8cca78c92ac4a2"
     }
   ]
 }
