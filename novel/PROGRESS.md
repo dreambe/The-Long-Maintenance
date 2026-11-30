@@ -4,11 +4,11 @@
 
 **状态：未完稿。**
 
-- 已完成章节：109 / 120。
-- 已完成章节正文：920,934 纯汉字。
-- 包括写作中的章节，当前已落盘正文：920,934 纯汉字。
+- 已完成章节：115 / 120。
+- 已完成章节正文：969,486 纯汉字。
+- 包括写作中的章节，当前已落盘正文：969,486 纯汉字。
 - 超过百万字的最低门槛：1,000,001 纯汉字。
-- 按已完成章节计算，仍差至少：79,067 纯汉字。
+- 按已完成章节计算，仍差至少：30,515 纯汉字。
 
 完成标记只表示作者完成该章初稿，不代替跨章校对或出版级质量验收。
 
@@ -111,6 +111,7 @@
 | 095 | [第095章 缩小的工作集](volumes/10-migration-table/ch095.md) | 9,237 | 初稿完成 |
 | 096 | [第九十六章　可拆与不可拆](volumes/10-migration-table/ch096.md) | 9,062 | 初稿完成 |
 | 097 | [第九十七章　留下的结构](volumes/10-migration-table/ch097.md) | 8,088 | 初稿完成 |
+| 098 | [第九十八章　低占空的节点](volumes/10-migration-table/ch098.md) | 7,698 | 初稿完成 |
 | 101 | [第101章 散热面积](volumes/11-heat-must-leave/ch101.md) | 7,296 | 初稿完成 |
 | 102 | [第102章 工质](volumes/11-heat-must-leave/ch102.md) | 7,463 | 初稿完成 |
 | 103 | [第103章 离地之前](volumes/11-heat-must-leave/ch103.md) | 6,806 | 初稿完成 |
@@ -118,11 +119,16 @@
 | 105 | [第105章 返回的时差](volumes/11-heat-must-leave/ch105.md) | 8,416 | 初稿完成 |
 | 106 | [第106章 轨道上的磨损](volumes/11-heat-must-leave/ch106.md) | 8,071 | 初稿完成 |
 | 107 | [第107章 远处的材料](volumes/11-heat-must-leave/ch107.md) | 8,125 | 初稿完成 |
+| 108 | [第108章 没有本地维修的节点](volumes/11-heat-must-leave/ch108.md) | 7,975 | 初稿完成 |
+| 109 | [第109章 跨代预算](volumes/11-heat-must-leave/ch109.md) | 7,798 | 初稿完成 |
 | 111 | [第111章 发起者之后](volumes/12-next-calibration/ch111.md) | 7,231 | 初稿完成 |
 | 112 | [第112章 修改过的期限](volumes/12-next-calibration/ch112.md) | 6,723 | 初稿完成 |
 | 113 | [第113章 慢支系](volumes/12-next-calibration/ch113.md) | 6,959 | 初稿完成 |
 | 114 | [第114章 断续的记录](volumes/12-next-calibration/ch114.md) | 8,166 | 初稿完成 |
 | 115 | [第115章 传来的旧版本](volumes/12-next-calibration/ch115.md) | 8,239 | 初稿完成 |
+| 116 | [第116章 不完整的连续](volumes/12-next-calibration/ch116.md) | 8,697 | 初稿完成 |
+| 117 | [第117章 仍可更换](volumes/12-next-calibration/ch117.md) | 7,976 | 初稿完成 |
+| 118 | [第118章 延期的工程](volumes/12-next-calibration/ch118.md) | 8,408 | 初稿完成 |
 
 ## 统计边界
 

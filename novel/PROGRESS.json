@@ -3,21 +3,15 @@
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 109,
-  "finished_chapters": 109,
-  "hanzi_all_written_prose": 920934,
-  "hanzi_in_finished_chapters": 920934,
-  "remaining_hanzi_at_least": 79067,
+  "draft_files": 115,
+  "finished_chapters": 115,
+  "hanzi_all_written_prose": 969486,
+  "hanzi_in_finished_chapters": 969486,
+  "remaining_hanzi_at_least": 30515,
   "missing_finished_chapters": [
-    98,
     99,
     100,
-    108,
-    109,
     110,
-    116,
-    117,
-    118,
     119,
     120
   ],
@@ -801,6 +795,14 @@
       "sha256": "7326c73fc430ea22841058c9589f11e4db197e70c9b63fa6c7a5c36721fc511b"
     },
     {
+      "chapter": 98,
+      "title": "第九十八章　低占空的节点",
+      "path": "novel/volumes/10-migration-table/ch098.md",
+      "hanzi": 7698,
+      "draft_finished": true,
+      "sha256": "08d58c24474b9610a0b54a1e86b7d39e9fd36b77b7acdc76d16d3cf1852f5b84"
+    },
+    {
       "chapter": 101,
       "title": "第101章 散热面积",
       "path": "novel/volumes/11-heat-must-leave/ch101.md",
@@ -857,6 +859,22 @@
       "sha256": "13849e2a0b90dd30a046b5aec896bc853a6d269f995bfdc198ec2e7d916cf314"
     },
     {
+      "chapter": 108,
+      "title": "第108章 没有本地维修的节点",
+      "path": "novel/volumes/11-heat-must-leave/ch108.md",
+      "hanzi": 7975,
+      "draft_finished": true,
+      "sha256": "54dbaa54e30c094ac07d9828157694437afacfbf12ba7a6c6f9148683ce38704"
+    },
+    {
+      "chapter": 109,
+      "title": "第109章 跨代预算",
+      "path": "novel/volumes/11-heat-must-leave/ch109.md",
+      "hanzi": 7798,
+      "draft_finished": true,
+      "sha256": "c74ecff90d5135106aba9773aebe0a1c49aa2a79e4be103252e125cf0211cc39"
+    },
+    {
       "chapter": 111,
       "title": "第111章 发起者之后",
       "path": "novel/volumes/12-next-calibration/ch111.md",
@@ -895,6 +913,30 @@
       "hanzi": 8239,
       "draft_finished": true,
       "sha256": "2c0fb62d01a55bd8a1f51645c4607db4cbe800f9518795c6d5de985bc9066577"
+    },
+    {
+      "chapter": 116,
+      "title": "第116章 不完整的连续",
+      "path": "novel/volumes/12-next-calibration/ch116.md",
+      "hanzi": 8697,
+      "draft_finished": true,
+      "sha256": "ac41edd9417e4414647b4606dfcc398745271addacbf02582a7265d407954ed7"
+    },
+    {
+      "chapter": 117,
+      "title": "第117章 仍可更换",
+      "path": "novel/volumes/12-next-calibration/ch117.md",
+      "hanzi": 7976,
+      "draft_finished": true,
+      "sha256": "331a971a900230951ee3e7f4347fb020c19360d8d800947963cb54fcf3d9c338"
+    },
+    {
+      "chapter": 118,
+      "title": "第118章 延期的工程",
+      "path": "novel/volumes/12-next-calibration/ch118.md",
+      "hanzi": 8408,
+      "draft_finished": true,
+      "sha256": "f1c86d33bd772fc3a13040958cf28b0a235b7a03c828b52c6d4bca61b2bf5b6b"
     }
   ]
 }

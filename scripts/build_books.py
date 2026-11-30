@@ -23,6 +23,7 @@ h1 { font-size: 1.65em; line-height: 1.45; margin: 1.8em 0 1.5em; }
 h2 { font-size: 1.25em; margin-top: 1.8em; }
 p { margin: 0 0 .65em; text-indent: 2em; orphans: 2; widows: 2; }
 .title p, .note { text-indent: 0; }
+hr.scene { border: 0; border-top: 1px solid currentColor; width: 3em; margin: 2em auto; opacity: .35; }
 .title { margin-top: 20%; }
 .subtitle { font-size: 1.2em; }
 nav ol { line-height: 1.8; }
@@ -43,7 +44,9 @@ def chapter_html(text):
     blocks = []
     for block in re.split(r"\n\s*\n", text):
         lines = block.splitlines()
-        if len(lines) == 1 and re.match(r"^#{1,6}\s", lines[0]):
+        if re.fullmatch(r"[\s*_-]{3,}", block):
+            blocks.append('<hr class="scene"/>')
+        elif len(lines) == 1 and re.match(r"^#{1,6}\s", lines[0]):
             level = min(len(lines[0]) - len(lines[0].lstrip("#")), 3)
             content = re.sub(r"^#{1,6}\s+", "", lines[0])
             blocks.append("<h%d>%s</h%d>" % (level, html.escape(content), level))
