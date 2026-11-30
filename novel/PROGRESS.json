@@ -3,35 +3,26 @@
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 52,
-  "finished_chapters": 50,
-  "hanzi_all_written_prose": 440027,
-  "hanzi_in_finished_chapters": 433483,
-  "remaining_hanzi_at_least": 566518,
+  "draft_files": 62,
+  "finished_chapters": 59,
+  "hanzi_all_written_prose": 519985,
+  "hanzi_in_finished_chapters": 506976,
+  "remaining_hanzi_at_least": 493025,
   "missing_finished_chapters": [
-    40,
-    45,
     46,
     47,
     48,
     49,
     50,
-    55,
-    56,
     57,
     58,
     59,
     60,
-    64,
-    65,
     66,
     67,
     68,
     69,
     70,
-    71,
-    72,
-    73,
     74,
     75,
     76,
@@ -399,9 +390,9 @@
       "chapter": 40,
       "title": "第四十章　切换之前",
       "path": "novel/volumes/04-common-ground/ch040.md",
-      "hanzi": 3984,
-      "draft_finished": false,
-      "sha256": "f617090f5b7ec4cb4371734e197154356299707320be7a352803f0941638335c"
+      "hanzi": 8441,
+      "draft_finished": true,
+      "sha256": "157e7596174d3a3070652ebe29155152c809713faa77a31fcee02560cdb4c5bd"
     },
     {
       "chapter": 41,
@@ -436,6 +427,22 @@
       "sha256": "f5f63fa6c9f098bc56b39a64e1eb6848bcb6cd3e923fc8acfce2c442969a80a4"
     },
     {
+      "chapter": 45,
+      "title": "第四十五章　负荷表",
+      "path": "novel/volumes/05-second-position/ch045.md",
+      "hanzi": 9211,
+      "draft_finished": true,
+      "sha256": "226f7b0db6a61674342e0b62d04261da5582843d108b4893bbb2d8ba1d6276e3"
+    },
+    {
+      "chapter": 46,
+      "title": "第四十六章　可交付的身体",
+      "path": "novel/volumes/05-second-position/ch046.md",
+      "hanzi": 6595,
+      "draft_finished": false,
+      "sha256": "f630d6feaef05745b5c3fec0be18f8f5b054e6506d731fd2ce1dc73bbecb7d54"
+    },
+    {
       "chapter": 51,
       "title": "第五十一章　两种误差",
       "path": "novel/volumes/06-differences/ch051.md",
@@ -447,9 +454,9 @@
       "chapter": 52,
       "title": "第五十二章　本地阈值",
       "path": "novel/volumes/06-differences/ch052.md",
-      "hanzi": 8784,
+      "hanzi": 8814,
       "draft_finished": true,
-      "sha256": "e18b140621b7467c53b79ded55ce3f98d9aafa747877f69bad52c40874c8d40f"
+      "sha256": "e4722e9d327fe24154dbc5a88b90bfeb0119b3f0b7de596d8fcb87003247cefe"
     },
     {
       "chapter": 53,
@@ -471,9 +478,25 @@
       "chapter": 55,
       "title": "第五十五章　不同的余量",
       "path": "novel/volumes/06-differences/ch055.md",
-      "hanzi": 2560,
+      "hanzi": 9127,
+      "draft_finished": true,
+      "sha256": "b66e617b2e09f3857944347df551099f5115ec5c7a4e67fda9482f21a193fbe7"
+    },
+    {
+      "chapter": 56,
+      "title": "第五十六章　摘要的外面",
+      "path": "novel/volumes/06-differences/ch056.md",
+      "hanzi": 8912,
+      "draft_finished": true,
+      "sha256": "a730a9b664ce6d4e684ea52f34113e7ba84cb2fdde482a377c58afc4a274ef30"
+    },
+    {
+      "chapter": 57,
+      "title": "第五十七章　年尺度的前沿",
+      "path": "novel/volumes/06-differences/ch057.md",
+      "hanzi": 4553,
       "draft_finished": false,
-      "sha256": "8a0d78f4a5ba5bb9d364192e8657201c8d7dc589e90394dfce78e9bc7c7172e9"
+      "sha256": "6f589e12f50e39e5257b4642a9cc9a7a1341b55c75e52d5d275fa3f4ca37da1f"
     },
     {
       "chapter": 61,
@@ -498,6 +521,54 @@
       "hanzi": 7727,
       "draft_finished": true,
       "sha256": "371b6dfb98db12972a32ca5767df126412767c158e5d3491fd135c015c4c40e1"
+    },
+    {
+      "chapter": 64,
+      "title": "第六十四章　第一种偏差",
+      "path": "novel/volumes/07-mutual-conditions/ch064.md",
+      "hanzi": 8757,
+      "draft_finished": true,
+      "sha256": "3f492398ebbdcb150126126683abc33ebc64d065ceeb8bbf35b60dfef51a4b94"
+    },
+    {
+      "chapter": 65,
+      "title": "第065章 另一种偏差",
+      "path": "novel/volumes/07-mutual-conditions/ch065.md",
+      "hanzi": 8966,
+      "draft_finished": true,
+      "sha256": "ce7ab769ca7bb2f9b4fc7f8e54a2707c1f9fcd66b89e0528f12d9e690723839a"
+    },
+    {
+      "chapter": 66,
+      "title": "第066章 边界试验",
+      "path": "novel/volumes/07-mutual-conditions/ch066.md",
+      "hanzi": 1861,
+      "draft_finished": false,
+      "sha256": "0cee01cbaff93a8c348c1ded9edac92ff6b9a26feeac5d8b1fa4f2fdf327ea82"
+    },
+    {
+      "chapter": 71,
+      "title": "第071章　校验的份额",
+      "path": "novel/volumes/08-slower-core/ch071.md",
+      "hanzi": 5872,
+      "draft_finished": true,
+      "sha256": "1867df2866c7765b579e0c8cb955dced901eb84de73187f841f7ceba611ac72e"
+    },
+    {
+      "chapter": 72,
+      "title": "第072章 纯度",
+      "path": "novel/volumes/08-slower-core/ch072.md",
+      "hanzi": 6018,
+      "draft_finished": true,
+      "sha256": "5f1e86d14edfb91d40f83eade73ca81233cde85fa07b8b2e21ddb74022ded17f"
+    },
+    {
+      "chapter": 73,
+      "title": "第073章 制造测量的工具",
+      "path": "novel/volumes/08-slower-core/ch073.md",
+      "hanzi": 8159,
+      "draft_finished": true,
+      "sha256": "5aea3f11d766c77298e29df309354852def4991f1c13e5243b490f7f9f0e3594"
     }
   ]
 }

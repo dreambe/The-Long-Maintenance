@@ -48,3 +48,12 @@
 - [NLR High-Flux Solar Furnace](https://www.nlr.gov/csp/facility-hfsf)：集中辐射可用于高温材料与工艺试验。仅支持直热路径的物理类别；不证明原体可复制该设施精度与效率。
 
 这些来源没有证明“一个孤立机器人能够从这颗虚构星球的矿物自主重建完整半导体工业”。这一点继续是小说条件分支与科学文章诚实保留的未验证门槛。
+
+## 第072章新增材料路径
+
+第072章采用小说条件分支中的小批熔盐电化学还原：盐料来自已取样支路的含钙、含氯沉积，经过有限分离仍含杂；可消耗含碳件来自已退出储能用途的旧单元，库存有限，不宣称已闭合碳材料生产。所有取样、运输、处理、容器和分离损耗都进入工艺。聚光在约1123 K小试中承担主要保温，电流承担实际反应与电损；4.2 kW是接收区热输入，不能当电力。
+
+- [Nohira、Yasuda、Ito（2003），Pinpoint and bulk electrochemical reduction of insulating silicon dioxide to silicon](https://www.nature.com/articles/nmat900)，doi:10.1038/nmat900：实验证明接触供电子的SiO₂可在熔融CaCl₂中还原。这只支持工艺类别，不能证明当地原料、粗容器或主体自制设备能够取得相同产物质量。
+- [Zhong等（2018），Purity and Minority Carrier Lifetime in Silicon Produced by Direct Electrolytic Reduction of SiO₂ in Molten CaCl₂](https://www.jstage.jst.go.jp/article/electrochemistry/86/2/86_17-00087/_article)，doi:10.5796/electrochemistry.17-00087：研究区分元素纯度与所得硅的电学质量。小说不搬用其纯度、寿命或实验室装置性能，只据此保留“还原产物/较高总体纯度不等于合格器件”的边界。
+
+第072章末仅有一个在限定条件中可重复的小试单元；它没有独立程序或完整行动闭环。容器污染、样品切分损耗、可测元素与检测下限、几何测量、封装和存放退化仍是未闭合环节。聚光架约12 m²，含跟踪误差、维护与错过窗口，没有新增先进传感器或无限储能。
