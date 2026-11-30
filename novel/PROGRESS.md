@@ -4,25 +4,25 @@
 
 **状态：未完稿。**
 
-- 已完成章节：69 / 120。
-- 已完成章节正文：585,892 纯汉字。
-- 包括写作中的章节，当前已落盘正文：596,921 纯汉字。
+- 已完成章节：81 / 120。
+- 已完成章节正文：685,484 纯汉字。
+- 包括写作中的章节，当前已落盘正文：685,484 纯汉字。
 - 超过百万字的最低门槛：1,000,001 纯汉字。
-- 按已完成章节计算，仍差至少：414,109 纯汉字。
+- 按已完成章节计算，仍差至少：314,517 纯汉字。
 
 完成标记只表示作者完成该章初稿，不代替跨章校对或出版级质量验收。
 
 | 章 | 标题 | 纯汉字 | 状态 |
 | --- | --- | ---: | --- |
 | 001 | [第一章　余量](volumes/01-readings/ch001.md) | 8,282 | 初稿完成 |
-| 002 | [第二章　接触点](volumes/01-readings/ch002.md) | 8,843 | 初稿完成 |
+| 002 | [第二章　接触点](volumes/01-readings/ch002.md) | 8,845 | 初稿完成 |
 | 003 | [第三章　未命名的周期](volumes/01-readings/ch003.md) | 7,956 | 初稿完成 |
-| 004 | [第四章　回程](volumes/01-readings/ch004.md) | 9,118 | 初稿完成 |
-| 005 | [第五章　埋下去的读数](volumes/01-readings/ch005.md) | 9,089 | 初稿完成 |
+| 004 | [第四章　回程](volumes/01-readings/ch004.md) | 9,126 | 初稿完成 |
+| 005 | [第五章　埋下去的读数](volumes/01-readings/ch005.md) | 9,091 | 初稿完成 |
 | 006 | [第六章　冷端](volumes/01-readings/ch006.md) | 9,662 | 初稿完成 |
-| 007 | [第七章　七号缝](volumes/01-readings/ch007.md) | 8,983 | 初稿完成 |
-| 008 | [第八章　负载](volumes/01-readings/ch008.md) | 9,995 | 初稿完成 |
-| 009 | [第九章　封接](volumes/01-readings/ch009.md) | 9,390 | 初稿完成 |
+| 007 | [第七章　七号缝](volumes/01-readings/ch007.md) | 8,984 | 初稿完成 |
+| 008 | [第八章　负载](volumes/01-readings/ch008.md) | 9,997 | 初稿完成 |
+| 009 | [第九章　封接](volumes/01-readings/ch009.md) | 9,393 | 初稿完成 |
 | 010 | [第十章　回流](volumes/01-readings/ch010.md) | 9,123 | 初稿完成 |
 | 011 | [第十一章　沉积](volumes/02-repetition/ch011.md) | 8,954 | 初稿完成 |
 | 012 | [第十二章　筛余](volumes/02-repetition/ch012.md) | 9,009 | 初稿完成 |
@@ -37,54 +37,64 @@
 | 021 | [第二十一章　余电](volumes/03-distance/ch021.md) | 9,481 | 初稿完成 |
 | 022 | [第二十二章　第二地点](volumes/03-distance/ch022.md) | 9,619 | 初稿完成 |
 | 023 | [第二十三章　线路](volumes/03-distance/ch023.md) | 8,422 | 初稿完成 |
-| 024 | [第二十四章　离开之后](volumes/03-distance/ch024.md) | 9,152 | 初稿完成 |
-| 025 | [第二十五章　过期读数](volumes/03-distance/ch025.md) | 8,807 | 初稿完成 |
+| 024 | [第二十四章　离开之后](volumes/03-distance/ch024.md) | 9,155 | 初稿完成 |
+| 025 | [第二十五章　过期读数](volumes/03-distance/ch025.md) | 8,808 | 初稿完成 |
 | 026 | [第二十六章　校验件](volumes/03-distance/ch026.md) | 8,932 | 初稿完成 |
-| 027 | [第二十七章　中断的序列](volumes/03-distance/ch027.md) | 9,089 | 初稿完成 |
+| 027 | [第二十七章　中断的序列](volumes/03-distance/ch027.md) | 9,091 | 初稿完成 |
 | 028 | [第二十八章　异地负荷](volumes/03-distance/ch028.md) | 9,363 | 初稿完成 |
 | 029 | [第二十九章　同一张图](volumes/03-distance/ch029.md) | 9,261 | 初稿完成 |
 | 030 | [第三十章　另一处温差](volumes/03-distance/ch030.md) | 8,935 | 初稿完成 |
 | 031 | [第三十一章　先到的振动](volumes/04-common-ground/ch031.md) | 9,028 | 初稿完成 |
 | 032 | [第032章　第二条裂隙](volumes/04-common-ground/ch032.md) | 8,699 | 初稿完成 |
-| 033 | [第033章　同时失压](volumes/04-common-ground/ch033.md) | 7,850 | 初稿完成 |
+| 033 | [第033章　同时失压](volumes/04-common-ground/ch033.md) | 7,852 | 初稿完成 |
 | 034 | [第034章　清单之外](volumes/04-common-ground/ch034.md) | 7,560 | 初稿完成 |
-| 035 | [第035章　保全](volumes/04-common-ground/ch035.md) | 8,128 | 初稿完成 |
-| 036 | [第三十六章　不能回收的记录](volumes/04-common-ground/ch036.md) | 9,196 | 初稿完成 |
+| 035 | [第035章　保全](volumes/04-common-ground/ch035.md) | 8,130 | 初稿完成 |
+| 036 | [第三十六章　不能回收的记录](volumes/04-common-ground/ch036.md) | 9,201 | 初稿完成 |
 | 037 | [第三十七章　不同的地基](volumes/04-common-ground/ch037.md) | 8,781 | 初稿完成 |
 | 038 | [第三十八章　空载](volumes/04-common-ground/ch038.md) | 8,395 | 初稿完成 |
-| 039 | [第三十九章　两条路径](volumes/04-common-ground/ch039.md) | 8,537 | 初稿完成 |
+| 039 | [第三十九章　两条路径](volumes/04-common-ground/ch039.md) | 8,540 | 初稿完成 |
 | 040 | [第四十章　切换之前](volumes/04-common-ground/ch040.md) | 8,441 | 初稿完成 |
 | 041 | [第四十一章　错开的窗口](volumes/05-second-position/ch041.md) | 8,859 | 初稿完成 |
 | 042 | [第四十二章　一个身体的路程](volumes/05-second-position/ch042.md) | 9,617 | 初稿完成 |
 | 043 | [第四十三章　远端工具](volumes/05-second-position/ch043.md) | 9,800 | 初稿完成 |
 | 044 | [第四十四章　未用的核心](volumes/05-second-position/ch044.md) | 9,477 | 初稿完成 |
-| 045 | [第四十五章　负荷表](volumes/05-second-position/ch045.md) | 9,211 | 初稿完成 |
-| 046 | [第四十六章　可交付的身体](volumes/05-second-position/ch046.md) | 9,064 | 初稿完成 |
+| 045 | [第四十五章　负荷表](volumes/05-second-position/ch045.md) | 9,212 | 初稿完成 |
+| 046 | [第四十六章　可交付的身体](volumes/05-second-position/ch046.md) | 9,035 | 初稿完成 |
 | 047 | [第047章 校准差](volumes/05-second-position/ch047.md) | 8,905 | 初稿完成 |
 | 048 | [第048章 第一次分开](volumes/05-second-position/ch048.md) | 8,599 | 初稿完成 |
+| 049 | [第049章 没有同步的那一段](volumes/05-second-position/ch049.md) | 8,346 | 初稿完成 |
+| 050 | [第050章 第二个执行位置](volumes/05-second-position/ch050.md) | 8,537 | 初稿完成 |
 | 051 | [第五十一章　两种误差](volumes/06-differences/ch051.md) | 8,865 | 初稿完成 |
-| 052 | [第五十二章　本地阈值](volumes/06-differences/ch052.md) | 8,814 | 初稿完成 |
+| 052 | [第五十二章　本地阈值](volumes/06-differences/ch052.md) | 8,812 | 初稿完成 |
 | 053 | [第五十三章　不共享的更新](volumes/06-differences/ch053.md) | 9,179 | 初稿完成 |
-| 054 | [第五十四章　同一批合金](volumes/06-differences/ch054.md) | 9,210 | 初稿完成 |
-| 055 | [第五十五章　不同的余量](volumes/06-differences/ch055.md) | 9,254 | 初稿完成 |
-| 056 | [第五十六章　摘要的外面](volumes/06-differences/ch056.md) | 8,912 | 初稿完成 |
+| 054 | [第五十四章　同一批合金](volumes/06-differences/ch054.md) | 9,216 | 初稿完成 |
+| 055 | [第五十五章　不同的余量](volumes/06-differences/ch055.md) | 9,255 | 初稿完成 |
+| 056 | [第五十六章　摘要的外面](volumes/06-differences/ch056.md) | 8,917 | 初稿完成 |
 | 057 | [第五十七章　年尺度的前沿](volumes/06-differences/ch057.md) | 6,730 | 初稿完成 |
 | 058 | [第058章 旧格式](volumes/06-differences/ch058.md) | 9,183 | 初稿完成 |
-| 059 | 第059章 缺失的相位 | 5,511 | 写作中 |
-| 061 | [第061章　未动过的一块](volumes/07-mutual-conditions/ch061.md) | 8,414 | 初稿完成 |
+| 059 | [第059章 缺失的相位](volumes/06-differences/ch059.md) | 9,035 | 初稿完成 |
+| 060 | [第060章 迟到的前沿](volumes/06-differences/ch060.md) | 10,430 | 初稿完成 |
+| 061 | [第061章　未动过的一块](volumes/07-mutual-conditions/ch061.md) | 8,415 | 初稿完成 |
 | 062 | [第062章　施加的热](volumes/07-mutual-conditions/ch062.md) | 6,303 | 初稿完成 |
 | 063 | [第063章　等待区](volumes/07-mutual-conditions/ch063.md) | 7,727 | 初稿完成 |
 | 064 | [第六十四章　第一种偏差](volumes/07-mutual-conditions/ch064.md) | 8,757 | 初稿完成 |
-| 065 | [第065章 另一种偏差](volumes/07-mutual-conditions/ch065.md) | 8,966 | 初稿完成 |
-| 066 | [第066章 边界试验](volumes/07-mutual-conditions/ch066.md) | 9,007 | 初稿完成 |
-| 067 | [第067章 隔离失败](volumes/07-mutual-conditions/ch067.md) | 8,953 | 初稿完成 |
-| 068 | 第068章 共同的流路 | 5,518 | 写作中 |
+| 065 | [第065章 另一种偏差](volumes/07-mutual-conditions/ch065.md) | 9,067 | 初稿完成 |
+| 066 | [第066章 边界试验](volumes/07-mutual-conditions/ch066.md) | 9,027 | 初稿完成 |
+| 067 | [第067章 隔离失败](volumes/07-mutual-conditions/ch067.md) | 8,955 | 初稿完成 |
+| 068 | [第068章 共同的流路](volumes/07-mutual-conditions/ch068.md) | 8,997 | 初稿完成 |
+| 069 | [第069章 退出的成本](volumes/07-mutual-conditions/ch069.md) | 8,856 | 初稿完成 |
+| 070 | [第070章 保留一段](volumes/07-mutual-conditions/ch070.md) | 8,818 | 初稿完成 |
 | 071 | [第071章　校验的份额](volumes/08-slower-core/ch071.md) | 5,872 | 初稿完成 |
 | 072 | [第072章 纯度](volumes/08-slower-core/ch072.md) | 6,018 | 初稿完成 |
 | 073 | [第073章 制造测量的工具](volumes/08-slower-core/ch073.md) | 8,159 | 初稿完成 |
+| 074 | [第074章 失效批次](volumes/08-slower-core/ch074.md) | 7,753 | 初稿完成 |
 | 081 | [第081章 品位](volumes/09-unsettled-account/ch081.md) | 6,321 | 初稿完成 |
 | 082 | [第082章 继承范围](volumes/09-unsettled-account/ch082.md) | 6,605 | 初稿完成 |
 | 083 | [第083章 关闭建议](volumes/09-unsettled-account/ch083.md) | 5,422 | 初稿完成 |
+| 084 | [第084章 较短的期限](volumes/09-unsettled-account/ch084.md) | 7,184 | 初稿完成 |
+| 101 | [第101章 散热面积](volumes/11-heat-must-leave/ch101.md) | 7,225 | 初稿完成 |
+| 102 | [第102章 工质](volumes/11-heat-must-leave/ch102.md) | 7,463 | 初稿完成 |
+| 103 | [第103章 离地之前](volumes/11-heat-must-leave/ch103.md) | 6,806 | 初稿完成 |
 
 ## 统计边界
 
