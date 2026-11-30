@@ -4,11 +4,11 @@
 
 **状态：未完稿。**
 
-- 已完成章节：59 / 120。
-- 已完成章节正文：506,976 纯汉字。
-- 包括写作中的章节，当前已落盘正文：519,985 纯汉字。
+- 已完成章节：69 / 120。
+- 已完成章节正文：585,892 纯汉字。
+- 包括写作中的章节，当前已落盘正文：596,921 纯汉字。
 - 超过百万字的最低门槛：1,000,001 纯汉字。
-- 按已完成章节计算，仍差至少：493,025 纯汉字。
+- 按已完成章节计算，仍差至少：414,109 纯汉字。
 
 完成标记只表示作者完成该章初稿，不代替跨章校对或出版级质量验收。
 
@@ -59,23 +59,32 @@
 | 043 | [第四十三章　远端工具](volumes/05-second-position/ch043.md) | 9,800 | 初稿完成 |
 | 044 | [第四十四章　未用的核心](volumes/05-second-position/ch044.md) | 9,477 | 初稿完成 |
 | 045 | [第四十五章　负荷表](volumes/05-second-position/ch045.md) | 9,211 | 初稿完成 |
-| 046 | 第四十六章　可交付的身体 | 6,595 | 写作中 |
+| 046 | [第四十六章　可交付的身体](volumes/05-second-position/ch046.md) | 9,064 | 初稿完成 |
+| 047 | [第047章 校准差](volumes/05-second-position/ch047.md) | 8,905 | 初稿完成 |
+| 048 | [第048章 第一次分开](volumes/05-second-position/ch048.md) | 8,599 | 初稿完成 |
 | 051 | [第五十一章　两种误差](volumes/06-differences/ch051.md) | 8,865 | 初稿完成 |
 | 052 | [第五十二章　本地阈值](volumes/06-differences/ch052.md) | 8,814 | 初稿完成 |
 | 053 | [第五十三章　不共享的更新](volumes/06-differences/ch053.md) | 9,179 | 初稿完成 |
 | 054 | [第五十四章　同一批合金](volumes/06-differences/ch054.md) | 9,210 | 初稿完成 |
-| 055 | [第五十五章　不同的余量](volumes/06-differences/ch055.md) | 9,127 | 初稿完成 |
+| 055 | [第五十五章　不同的余量](volumes/06-differences/ch055.md) | 9,254 | 初稿完成 |
 | 056 | [第五十六章　摘要的外面](volumes/06-differences/ch056.md) | 8,912 | 初稿完成 |
-| 057 | 第五十七章　年尺度的前沿 | 4,553 | 写作中 |
+| 057 | [第五十七章　年尺度的前沿](volumes/06-differences/ch057.md) | 6,730 | 初稿完成 |
+| 058 | [第058章 旧格式](volumes/06-differences/ch058.md) | 9,183 | 初稿完成 |
+| 059 | 第059章 缺失的相位 | 5,511 | 写作中 |
 | 061 | [第061章　未动过的一块](volumes/07-mutual-conditions/ch061.md) | 8,414 | 初稿完成 |
 | 062 | [第062章　施加的热](volumes/07-mutual-conditions/ch062.md) | 6,303 | 初稿完成 |
 | 063 | [第063章　等待区](volumes/07-mutual-conditions/ch063.md) | 7,727 | 初稿完成 |
 | 064 | [第六十四章　第一种偏差](volumes/07-mutual-conditions/ch064.md) | 8,757 | 初稿完成 |
 | 065 | [第065章 另一种偏差](volumes/07-mutual-conditions/ch065.md) | 8,966 | 初稿完成 |
-| 066 | 第066章 边界试验 | 1,861 | 写作中 |
+| 066 | [第066章 边界试验](volumes/07-mutual-conditions/ch066.md) | 9,007 | 初稿完成 |
+| 067 | [第067章 隔离失败](volumes/07-mutual-conditions/ch067.md) | 8,953 | 初稿完成 |
+| 068 | 第068章 共同的流路 | 5,518 | 写作中 |
 | 071 | [第071章　校验的份额](volumes/08-slower-core/ch071.md) | 5,872 | 初稿完成 |
 | 072 | [第072章 纯度](volumes/08-slower-core/ch072.md) | 6,018 | 初稿完成 |
 | 073 | [第073章 制造测量的工具](volumes/08-slower-core/ch073.md) | 8,159 | 初稿完成 |
+| 081 | [第081章 品位](volumes/09-unsettled-account/ch081.md) | 6,321 | 初稿完成 |
+| 082 | [第082章 继承范围](volumes/09-unsettled-account/ch082.md) | 6,605 | 初稿完成 |
+| 083 | [第083章 关闭建议](volumes/09-unsettled-account/ch083.md) | 5,422 | 初稿完成 |
 
 ## 统计边界
 

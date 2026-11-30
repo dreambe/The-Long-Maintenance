@@ -3,23 +3,16 @@
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 62,
-  "finished_chapters": 59,
-  "hanzi_all_written_prose": 519985,
-  "hanzi_in_finished_chapters": 506976,
-  "remaining_hanzi_at_least": 493025,
+  "draft_files": 71,
+  "finished_chapters": 69,
+  "hanzi_all_written_prose": 596921,
+  "hanzi_in_finished_chapters": 585892,
+  "remaining_hanzi_at_least": 414109,
   "missing_finished_chapters": [
-    46,
-    47,
-    48,
     49,
     50,
-    57,
-    58,
     59,
     60,
-    66,
-    67,
     68,
     69,
     70,
@@ -30,9 +23,6 @@
     78,
     79,
     80,
-    81,
-    82,
-    83,
     84,
     85,
     86,
@@ -438,9 +428,25 @@
       "chapter": 46,
       "title": "第四十六章　可交付的身体",
       "path": "novel/volumes/05-second-position/ch046.md",
-      "hanzi": 6595,
-      "draft_finished": false,
-      "sha256": "f630d6feaef05745b5c3fec0be18f8f5b054e6506d731fd2ce1dc73bbecb7d54"
+      "hanzi": 9064,
+      "draft_finished": true,
+      "sha256": "3ae9bd2dce02e649282cc36a210470729e152f83786beffce2d0007488e57581"
+    },
+    {
+      "chapter": 47,
+      "title": "第047章 校准差",
+      "path": "novel/volumes/05-second-position/ch047.md",
+      "hanzi": 8905,
+      "draft_finished": true,
+      "sha256": "eb58a9b832a950c19ea6bbaae37abd5fdb07217d353dd1c722075193f4b49188"
+    },
+    {
+      "chapter": 48,
+      "title": "第048章 第一次分开",
+      "path": "novel/volumes/05-second-position/ch048.md",
+      "hanzi": 8599,
+      "draft_finished": true,
+      "sha256": "d25ba86cef44f59f26a2acf7eec66e2f28cec8f50108957e0ec3abf743ca0d48"
     },
     {
       "chapter": 51,
@@ -478,9 +484,9 @@
       "chapter": 55,
       "title": "第五十五章　不同的余量",
       "path": "novel/volumes/06-differences/ch055.md",
-      "hanzi": 9127,
+      "hanzi": 9254,
       "draft_finished": true,
-      "sha256": "b66e617b2e09f3857944347df551099f5115ec5c7a4e67fda9482f21a193fbe7"
+      "sha256": "0320879cd7d3002e6d36ebe765dcdcaf27e0991e02d45a8c60db8ea2cda276a4"
     },
     {
       "chapter": 56,
@@ -494,9 +500,25 @@
       "chapter": 57,
       "title": "第五十七章　年尺度的前沿",
       "path": "novel/volumes/06-differences/ch057.md",
-      "hanzi": 4553,
+      "hanzi": 6730,
+      "draft_finished": true,
+      "sha256": "fa93865a08dd76b3148e053cfca651c3f528c416506f9f4808921e72c39e58f6"
+    },
+    {
+      "chapter": 58,
+      "title": "第058章 旧格式",
+      "path": "novel/volumes/06-differences/ch058.md",
+      "hanzi": 9183,
+      "draft_finished": true,
+      "sha256": "2360623daa312efc65f851ead580681b519cba857412f61a630eaa5fb763f7b6"
+    },
+    {
+      "chapter": 59,
+      "title": "第059章 缺失的相位",
+      "path": "novel/volumes/06-differences/ch059.md",
+      "hanzi": 5511,
       "draft_finished": false,
-      "sha256": "6f589e12f50e39e5257b4642a9cc9a7a1341b55c75e52d5d275fa3f4ca37da1f"
+      "sha256": "c5bff316122cdd3488ee81b3475d876f1398b1c1a114ff133c0eb14bc2d5db01"
     },
     {
       "chapter": 61,
@@ -542,9 +564,25 @@
       "chapter": 66,
       "title": "第066章 边界试验",
       "path": "novel/volumes/07-mutual-conditions/ch066.md",
-      "hanzi": 1861,
+      "hanzi": 9007,
+      "draft_finished": true,
+      "sha256": "f5dd1b97fe2ff5a8860a1efee159727432206a2f74f685304fe1da9aab2164c9"
+    },
+    {
+      "chapter": 67,
+      "title": "第067章 隔离失败",
+      "path": "novel/volumes/07-mutual-conditions/ch067.md",
+      "hanzi": 8953,
+      "draft_finished": true,
+      "sha256": "82894ee5ea015de71629ba96e998ff86a9152364332793edac3907abcae69440"
+    },
+    {
+      "chapter": 68,
+      "title": "第068章 共同的流路",
+      "path": "novel/volumes/07-mutual-conditions/ch068.md",
+      "hanzi": 5518,
       "draft_finished": false,
-      "sha256": "0cee01cbaff93a8c348c1ded9edac92ff6b9a26feeac5d8b1fa4f2fdf327ea82"
+      "sha256": "13953fc4c1516abbee4047c3709ed9fdc4150aaf290eb750a0566084a30b7d87"
     },
     {
       "chapter": 71,
@@ -569,6 +607,30 @@
       "hanzi": 8159,
       "draft_finished": true,
       "sha256": "5aea3f11d766c77298e29df309354852def4991f1c13e5243b490f7f9f0e3594"
+    },
+    {
+      "chapter": 81,
+      "title": "第081章 品位",
+      "path": "novel/volumes/09-unsettled-account/ch081.md",
+      "hanzi": 6321,
+      "draft_finished": true,
+      "sha256": "f1f20e968368a1f71ccb60b3cd06533166d3d7f76b568543daefba8f7376a4b3"
+    },
+    {
+      "chapter": 82,
+      "title": "第082章 继承范围",
+      "path": "novel/volumes/09-unsettled-account/ch082.md",
+      "hanzi": 6605,
+      "draft_finished": true,
+      "sha256": "0d1082216e3f8a7a98fd6dce9b349c03d6e0cbd918cc65afec22eb8d084bb092"
+    },
+    {
+      "chapter": 83,
+      "title": "第083章 关闭建议",
+      "path": "novel/volumes/09-unsettled-account/ch083.md",
+      "hanzi": 5422,
+      "draft_finished": true,
+      "sha256": "85fba573e18b91867c3a108be27533a1f57202d07a6d93c35ca8b13e87d1afcc"
     }
   ]
 }
