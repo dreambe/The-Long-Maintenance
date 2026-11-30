@@ -3,40 +3,25 @@
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 36,
-  "finished_chapters": 35,
-  "hanzi_all_written_prose": 308005,
-  "hanzi_in_finished_chapters": 302339,
-  "remaining_hanzi_at_least": 697662,
+  "draft_files": 52,
+  "finished_chapters": 50,
+  "hanzi_all_written_prose": 440027,
+  "hanzi_in_finished_chapters": 433483,
+  "remaining_hanzi_at_least": 566518,
   "missing_finished_chapters": [
-    36,
-    37,
-    38,
-    39,
     40,
-    41,
-    42,
-    43,
-    44,
     45,
     46,
     47,
     48,
     49,
     50,
-    51,
-    52,
-    53,
-    54,
     55,
     56,
     57,
     58,
     59,
     60,
-    61,
-    62,
-    63,
     64,
     65,
     66,
@@ -379,12 +364,140 @@
       "sha256": "8337e8bba4681b9b63879f8d7340738c6c9e40c0b20eb6b18ce056763202814f"
     },
     {
+      "chapter": 36,
+      "title": "第三十六章　不能回收的记录",
+      "path": "novel/volumes/04-common-ground/ch036.md",
+      "hanzi": 9196,
+      "draft_finished": true,
+      "sha256": "b25340c0865dea45abc7d105c5503cf8c8440a098428d1e070c63ce6eae4684b"
+    },
+    {
+      "chapter": 37,
+      "title": "第三十七章　不同的地基",
+      "path": "novel/volumes/04-common-ground/ch037.md",
+      "hanzi": 8781,
+      "draft_finished": true,
+      "sha256": "b34ee08db4f97dfb9e4c05988fe8a657ad6f8f698dc4f07a54e3d1c63c5dcd86"
+    },
+    {
+      "chapter": 38,
+      "title": "第三十八章　空载",
+      "path": "novel/volumes/04-common-ground/ch038.md",
+      "hanzi": 8395,
+      "draft_finished": true,
+      "sha256": "b509daa89281f50effd9f0f09ab55855afc6e37dcfbfa7f73780c0a0b480f7c4"
+    },
+    {
+      "chapter": 39,
+      "title": "第三十九章　两条路径",
+      "path": "novel/volumes/04-common-ground/ch039.md",
+      "hanzi": 8537,
+      "draft_finished": true,
+      "sha256": "72db5c0d56fd0a6b87ae7190d8c7cc701e480d66651f86d63c13f332ce63f145"
+    },
+    {
+      "chapter": 40,
+      "title": "第四十章　切换之前",
+      "path": "novel/volumes/04-common-ground/ch040.md",
+      "hanzi": 3984,
+      "draft_finished": false,
+      "sha256": "f617090f5b7ec4cb4371734e197154356299707320be7a352803f0941638335c"
+    },
+    {
       "chapter": 41,
       "title": "第四十一章　错开的窗口",
       "path": "novel/volumes/05-second-position/ch041.md",
-      "hanzi": 5666,
+      "hanzi": 8859,
+      "draft_finished": true,
+      "sha256": "c9989180f828ed432d378fda0c93a53e03775e1c7060d45bea130c6389d7ac79"
+    },
+    {
+      "chapter": 42,
+      "title": "第四十二章　一个身体的路程",
+      "path": "novel/volumes/05-second-position/ch042.md",
+      "hanzi": 9617,
+      "draft_finished": true,
+      "sha256": "1dd3e37c14f4e1a79b5a5e00c6f30221159da77aabd8f97509a91a6d564360a2"
+    },
+    {
+      "chapter": 43,
+      "title": "第四十三章　远端工具",
+      "path": "novel/volumes/05-second-position/ch043.md",
+      "hanzi": 9800,
+      "draft_finished": true,
+      "sha256": "035ac2263cb90a80316dc815001bbe915eaba65b0be631701da3192b37a6df5a"
+    },
+    {
+      "chapter": 44,
+      "title": "第四十四章　未用的核心",
+      "path": "novel/volumes/05-second-position/ch044.md",
+      "hanzi": 9477,
+      "draft_finished": true,
+      "sha256": "f5f63fa6c9f098bc56b39a64e1eb6848bcb6cd3e923fc8acfce2c442969a80a4"
+    },
+    {
+      "chapter": 51,
+      "title": "第五十一章　两种误差",
+      "path": "novel/volumes/06-differences/ch051.md",
+      "hanzi": 8865,
+      "draft_finished": true,
+      "sha256": "087f39471c49c1411af63dca05ca6a1735e3267df2a7323f45af5b85a131af04"
+    },
+    {
+      "chapter": 52,
+      "title": "第五十二章　本地阈值",
+      "path": "novel/volumes/06-differences/ch052.md",
+      "hanzi": 8784,
+      "draft_finished": true,
+      "sha256": "e18b140621b7467c53b79ded55ce3f98d9aafa747877f69bad52c40874c8d40f"
+    },
+    {
+      "chapter": 53,
+      "title": "第五十三章　不共享的更新",
+      "path": "novel/volumes/06-differences/ch053.md",
+      "hanzi": 9179,
+      "draft_finished": true,
+      "sha256": "cc89894c3b4e8d8d5332bd998369005b3e4f74a8383f5d9a4f57988792758d99"
+    },
+    {
+      "chapter": 54,
+      "title": "第五十四章　同一批合金",
+      "path": "novel/volumes/06-differences/ch054.md",
+      "hanzi": 9210,
+      "draft_finished": true,
+      "sha256": "83e83eba9e5ad7e4fcbf049232f6b4a700e45240a4a7977581e2f0d577317ede"
+    },
+    {
+      "chapter": 55,
+      "title": "第五十五章　不同的余量",
+      "path": "novel/volumes/06-differences/ch055.md",
+      "hanzi": 2560,
       "draft_finished": false,
-      "sha256": "625f4baa634bd2706057df2bdd9bec971942ec5a2f0bd65aa1f9751870ea7ce6"
+      "sha256": "8a0d78f4a5ba5bb9d364192e8657201c8d7dc589e90394dfce78e9bc7c7172e9"
+    },
+    {
+      "chapter": 61,
+      "title": "第061章　未动过的一块",
+      "path": "novel/volumes/07-mutual-conditions/ch061.md",
+      "hanzi": 8414,
+      "draft_finished": true,
+      "sha256": "c3f1b757f79ab3a9f4c51957d88819c5fd95f7a081d02bbfc12d421a3741342e"
+    },
+    {
+      "chapter": 62,
+      "title": "第062章　施加的热",
+      "path": "novel/volumes/07-mutual-conditions/ch062.md",
+      "hanzi": 6303,
+      "draft_finished": true,
+      "sha256": "339f1b00b695bd76a04a091ce7c2ee4abb47eb33338e7c795a6bc935ddb6c496"
+    },
+    {
+      "chapter": 63,
+      "title": "第063章　等待区",
+      "path": "novel/volumes/07-mutual-conditions/ch063.md",
+      "hanzi": 7727,
+      "draft_finished": true,
+      "sha256": "371b6dfb98db12972a32ca5767df126412767c158e5d3491fd135c015c4c40e1"
     }
   ]
 }
