@@ -3,38 +3,24 @@
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 9,
-  "finished_chapters": 6,
-  "hanzi_all_written_prose": 65356,
-  "hanzi_in_finished_chapters": 53821,
-  "remaining_hanzi_at_least": 946180,
+  "draft_files": 21,
+  "finished_chapters": 20,
+  "hanzi_all_written_prose": 178594,
+  "hanzi_in_finished_chapters": 175270,
+  "remaining_hanzi_at_least": 824731,
   "missing_finished_chapters": [
-    3,
-    4,
-    5,
-    6,
     7,
     8,
     9,
     10,
-    13,
-    14,
-    15,
-    16,
     17,
     18,
     19,
     20,
-    23,
-    24,
-    25,
-    26,
     27,
     28,
     29,
     30,
-    31,
-    32,
     33,
     34,
     35,
@@ -147,9 +133,33 @@
       "chapter": 3,
       "title": "第三章　未命名的周期",
       "path": "novel/volumes/01-readings/ch003.md",
-      "hanzi": 3416,
-      "draft_finished": false,
-      "sha256": "bab25c1d14615c18c807b225bab2633ff2e26322eebaa28d674a1f5dc00d8f08"
+      "hanzi": 7956,
+      "draft_finished": true,
+      "sha256": "f542482f4b228f1b15b068525f966ca88623621458bf3bd25850c1fec3de8064"
+    },
+    {
+      "chapter": 4,
+      "title": "第四章　回程",
+      "path": "novel/volumes/01-readings/ch004.md",
+      "hanzi": 9118,
+      "draft_finished": true,
+      "sha256": "dc287c6b7cd1d622a11c586de480e250903ac2b46492e00ec7749db1787f8f75"
+    },
+    {
+      "chapter": 5,
+      "title": "第五章　埋下去的读数",
+      "path": "novel/volumes/01-readings/ch005.md",
+      "hanzi": 9089,
+      "draft_finished": true,
+      "sha256": "c2a80ce76dc3d3c4451c234cae35794f40666b45a75385adf2e2aef575413992"
+    },
+    {
+      "chapter": 6,
+      "title": "第六章　冷端",
+      "path": "novel/volumes/01-readings/ch006.md",
+      "hanzi": 9662,
+      "draft_finished": true,
+      "sha256": "c2f4002566ec2271e00ff7b5740d050efee3b28b40d3277a2adf0e09bab0548a"
     },
     {
       "chapter": 11,
@@ -171,17 +181,49 @@
       "chapter": 13,
       "title": "第十三章　储存的温度",
       "path": "novel/volumes/02-repetition/ch013.md",
-      "hanzi": 4190,
+      "hanzi": 8394,
+      "draft_finished": true,
+      "sha256": "2d3b0b36306796456f270afc9a27dd43b8130b1c21e6455ec2b71d75fd6a1250"
+    },
+    {
+      "chapter": 14,
+      "title": "第十四章　低变化项",
+      "path": "novel/volumes/02-repetition/ch014.md",
+      "hanzi": 9027,
+      "draft_finished": true,
+      "sha256": "b0f2d1ba4529ef52fdc0464cca5f96e7fbf3446f2d4608a884949ce93439d63f"
+    },
+    {
+      "chapter": 15,
+      "title": "第十五章　不可恢复",
+      "path": "novel/volumes/02-repetition/ch015.md",
+      "hanzi": 7786,
+      "draft_finished": true,
+      "sha256": "19163aab9a57945c7c535faf25e737f277c89af8251e732913866bb34c1e5869"
+    },
+    {
+      "chapter": 16,
+      "title": "第十六章　回差",
+      "path": "novel/volumes/02-repetition/ch016.md",
+      "hanzi": 7333,
+      "draft_finished": true,
+      "sha256": "f860b85dd2839fda8616d5a59cc1f0d6b32b0d87f614cf2b912d6de9979bb4f8"
+    },
+    {
+      "chapter": 17,
+      "title": "第十七章　旧件",
+      "path": "novel/volumes/02-repetition/ch017.md",
+      "hanzi": 3324,
       "draft_finished": false,
-      "sha256": "b32234b959a5a86f2d10b50c05d8886f8389cd7514e5b8b20ea22d854751c26e"
+      "sha256": "5f528d1b01312bef08adb0b621d55075b04a1308e3eb877e0fd1cd7079a8d139"
     },
     {
       "chapter": 21,
       "title": "第二十一章　余电",
       "path": "novel/volumes/03-distance/ch021.md",
-      "hanzi": 9140,
+      "hanzi": 9203,
       "draft_finished": true,
-      "sha256": "eb762a750cbde642dfa4d6d06f55ade972e1ffb85bae106b469aa80c7b8106d9"
+      "sha256": "7671abae226d054a3c8e87da5505c843394ab9c0023339815377930f95a8e158"
     },
     {
       "chapter": 22,
@@ -195,9 +237,49 @@
       "chapter": 23,
       "title": "第二十三章　线路",
       "path": "novel/volumes/03-distance/ch023.md",
-      "hanzi": 3929,
-      "draft_finished": false,
-      "sha256": "fe3b28dde994c437afe61f8cb64bb819763bdbb7adef3737a2ef99f97983bd16"
+      "hanzi": 8417,
+      "draft_finished": true,
+      "sha256": "e1fbc27aee1c3cc88775da3c044da124c7d8c0fd1db4fe2a6ed4d50688d6ea0f"
+    },
+    {
+      "chapter": 24,
+      "title": "第二十四章　离开之后",
+      "path": "novel/volumes/03-distance/ch024.md",
+      "hanzi": 9152,
+      "draft_finished": true,
+      "sha256": "a3643a6ac5a657cafda8c65af0f0a139f9bd6de206233a40c9ae4fa2b8a0f23f"
+    },
+    {
+      "chapter": 25,
+      "title": "第二十五章　过期读数",
+      "path": "novel/volumes/03-distance/ch025.md",
+      "hanzi": 8798,
+      "draft_finished": true,
+      "sha256": "f4c7d05a547be02c7d69adcf7414770393eff09a06a142b52e1e99a8237a0799"
+    },
+    {
+      "chapter": 26,
+      "title": "第二十六章　校验件",
+      "path": "novel/volumes/03-distance/ch026.md",
+      "hanzi": 8927,
+      "draft_finished": true,
+      "sha256": "12201b2e270ba78493ff32976900eea88819bd8b525e43b5b07c77830cd523e5"
+    },
+    {
+      "chapter": 31,
+      "title": "第三十一章　先到的振动",
+      "path": "novel/volumes/04-common-ground/ch031.md",
+      "hanzi": 9028,
+      "draft_finished": true,
+      "sha256": "edab086ae6be0da6d083e21767de4a36c455a05cbb036305e0377d0dd17ec8b8"
+    },
+    {
+      "chapter": 32,
+      "title": "第032章　第二条裂隙",
+      "path": "novel/volumes/04-common-ground/ch032.md",
+      "hanzi": 8699,
+      "draft_finished": true,
+      "sha256": "033962e02e9265b3dbd2e83f7fa227964ac650df86577ec21601b97c4cf6bcab"
     }
   ]
 }
