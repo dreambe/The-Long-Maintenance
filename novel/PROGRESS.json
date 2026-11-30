@@ -3,44 +3,27 @@
   "counting_rule": "仅chNNN.md正文纯汉字；排除标题、HTML注释及全部规划/连续性资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 81,
-  "finished_chapters": 81,
-  "hanzi_all_written_prose": 685484,
-  "hanzi_in_finished_chapters": 685484,
-  "remaining_hanzi_at_least": 314517,
+  "draft_files": 101,
+  "finished_chapters": 98,
+  "hanzi_all_written_prose": 835133,
+  "hanzi_in_finished_chapters": 826735,
+  "remaining_hanzi_at_least": 173266,
   "missing_finished_chapters": [
-    75,
-    76,
-    77,
-    78,
     79,
     80,
-    85,
-    86,
-    87,
-    88,
     89,
     90,
-    91,
-    92,
-    93,
-    94,
     95,
     96,
     97,
     98,
     99,
     100,
-    104,
-    105,
     106,
     107,
     108,
     109,
     110,
-    111,
-    112,
-    113,
     114,
     115,
     116,
@@ -602,7 +585,7 @@
       "path": "novel/volumes/07-mutual-conditions/ch069.md",
       "hanzi": 8856,
       "draft_finished": true,
-      "sha256": "8f0d2cc23e0ff505d508c4fb23daf37339736c6f42f7b5637ca734210b1b390f"
+      "sha256": "a834b5fee2ef535d3f888e332c8609830eb07f431a997b8a22203a8452d51504"
     },
     {
       "chapter": 70,
@@ -645,6 +628,46 @@
       "sha256": "640df7effc72120b21aec3e127b5ff48c3f7441c2c2ec908e0009175e96eef35"
     },
     {
+      "chapter": 75,
+      "title": "第075章 足够小的程序",
+      "path": "novel/volumes/08-slower-core/ch075.md",
+      "hanzi": 9721,
+      "draft_finished": true,
+      "sha256": "7049680e15c3957c7a8266f99ca5ae69cd294ebd5035dec9f12572375645171e"
+    },
+    {
+      "chapter": 76,
+      "title": "第076章 大而缓慢",
+      "path": "novel/volumes/08-slower-core/ch076.md",
+      "hanzi": 9052,
+      "draft_finished": true,
+      "sha256": "a79481415a7c2cb8e03782e16142e52621bb1a534abdcdda5b56ea07595bf9d2"
+    },
+    {
+      "chapter": 77,
+      "title": "第077章 无法同时保留",
+      "path": "novel/volumes/08-slower-core/ch077.md",
+      "hanzi": 8887,
+      "draft_finished": true,
+      "sha256": "1fe01cbe8cc4143769d8d9410c2e9d1425a5165aa2b9ff206c730c55ec0e2b7f"
+    },
+    {
+      "chapter": 78,
+      "title": "第078章 重叠运行",
+      "path": "novel/volumes/08-slower-core/ch078.md",
+      "hanzi": 8304,
+      "draft_finished": true,
+      "sha256": "39a68540fefa680a834cdd2c2e547073d638eedba5676cda7338a9503ea4fd08"
+    },
+    {
+      "chapter": 79,
+      "title": "第079章 切断",
+      "path": "novel/volumes/08-slower-core/ch079.md",
+      "hanzi": 4426,
+      "draft_finished": false,
+      "sha256": "231fc95a0376493d0a269bc100e47604810f710c9a237160127b5cc3bea00906"
+    },
+    {
       "chapter": 81,
       "title": "第081章 品位",
       "path": "novel/volumes/09-unsettled-account/ch081.md",
@@ -677,6 +700,86 @@
       "sha256": "8e8d1a4824e3f135e6451a845b57a428dbe778ae7a1ee7539b6f1a8bba3e3953"
     },
     {
+      "chapter": 85,
+      "title": "第085章 旧误差",
+      "path": "novel/volumes/09-unsettled-account/ch085.md",
+      "hanzi": 7626,
+      "draft_finished": true,
+      "sha256": "a4aaca9116cd55efb5642660d46d9cf712f1d359041c505813e48f7e6af3ff64"
+    },
+    {
+      "chapter": 86,
+      "title": "第086章 没有新增读数",
+      "path": "novel/volumes/09-unsettled-account/ch086.md",
+      "hanzi": 7094,
+      "draft_finished": true,
+      "sha256": "63cc6f5131a5317d883446d26eea7d284c19c25ace9e132f47ad0317ca3af800"
+    },
+    {
+      "chapter": 87,
+      "title": "第087章 另一份预算",
+      "path": "novel/volumes/09-unsettled-account/ch087.md",
+      "hanzi": 7591,
+      "draft_finished": true,
+      "sha256": "c5798fe2b34468daa606999f6419d146b017e3c67a7954639955a149d991a6c2"
+    },
+    {
+      "chapter": 88,
+      "title": "第088章 可修改的理由",
+      "path": "novel/volumes/09-unsettled-account/ch088.md",
+      "hanzi": 8595,
+      "draft_finished": true,
+      "sha256": "89b4414994421deb790faa0c2eff1f7a4234356df431e9820b6b04a507fc051f"
+    },
+    {
+      "chapter": 89,
+      "title": "第089章 配额",
+      "path": "novel/volumes/09-unsettled-account/ch089.md",
+      "hanzi": 2138,
+      "draft_finished": false,
+      "sha256": "431b0f6b82ece2ca2cd276fcf884d4a3d8f3cf5e91f7a156c90cc5ec0a55307b"
+    },
+    {
+      "chapter": 91,
+      "title": "第091章 最后的高品位层",
+      "path": "novel/volumes/10-migration-table/ch091.md",
+      "hanzi": 9481,
+      "draft_finished": true,
+      "sha256": "fb765f8f2b2537b69b189d3c9ae5a0fc1091d2cca89cb2ff85e0009fc2454475"
+    },
+    {
+      "chapter": 92,
+      "title": "第092章 回收率",
+      "path": "novel/volumes/10-migration-table/ch092.md",
+      "hanzi": 8793,
+      "draft_finished": true,
+      "sha256": "c377177a8af96f770652fa4b272a22c0719cbb530b57c6a4b0bcc703be2179e7"
+    },
+    {
+      "chapter": 93,
+      "title": "第093章 更远的试样",
+      "path": "novel/volumes/10-migration-table/ch093.md",
+      "hanzi": 9267,
+      "draft_finished": true,
+      "sha256": "1aede6cad6534fc060a9cbf49be4aacbf5ea5b94e24ac8cf5399b9d94508d8f7"
+    },
+    {
+      "chapter": 94,
+      "title": "第094章 运输中的损耗",
+      "path": "novel/volumes/10-migration-table/ch094.md",
+      "hanzi": 9191,
+      "draft_finished": true,
+      "sha256": "b778b9f9bd7fce0d6d33cf78ed81f9826e67edf122101f7195fb727fa770051b"
+    },
+    {
+      "chapter": 95,
+      "title": "第095章 缩小的工作集",
+      "path": "novel/volumes/10-migration-table/ch095.md",
+      "hanzi": 1834,
+      "draft_finished": false,
+      "sha256": "16c95cb7b02492605f12564a22e82c2c2395c81cdcdbd66718e568ab447b24a1"
+    },
+    {
       "chapter": 101,
       "title": "第101章 散热面积",
       "path": "novel/volumes/11-heat-must-leave/ch101.md",
@@ -699,6 +802,46 @@
       "hanzi": 6806,
       "draft_finished": true,
       "sha256": "419cad7331d33eda1cd077d4b4518aa733abd9e20b6bef8e9dab3a5c805cde68"
+    },
+    {
+      "chapter": 104,
+      "title": "第104章 损失的一级",
+      "path": "novel/volumes/11-heat-must-leave/ch104.md",
+      "hanzi": 8426,
+      "draft_finished": true,
+      "sha256": "45f6e859f162af251c3ba1d2800d888e6bb73ede8457112e82cdc95ee0848182"
+    },
+    {
+      "chapter": 105,
+      "title": "第105章 返回的时差",
+      "path": "novel/volumes/11-heat-must-leave/ch105.md",
+      "hanzi": 8416,
+      "draft_finished": true,
+      "sha256": "d0273a2ef4ed190fb43a9cc157e9af31950762b9977d61e433881c0504309c1c"
+    },
+    {
+      "chapter": 111,
+      "title": "第111章 发起者之后",
+      "path": "novel/volumes/12-next-calibration/ch111.md",
+      "hanzi": 7231,
+      "draft_finished": true,
+      "sha256": "ed7aeb0e3e1ce28f9b59e02a65bd72c390b99bc0e8385f4de9ea79d7a59b616c"
+    },
+    {
+      "chapter": 112,
+      "title": "第112章 修改过的期限",
+      "path": "novel/volumes/12-next-calibration/ch112.md",
+      "hanzi": 6723,
+      "draft_finished": true,
+      "sha256": "8ee9c3c3ea7f3b56c7765b4118284522b2c832a036a35c387bef334a8e809bdf"
+    },
+    {
+      "chapter": 113,
+      "title": "第113章 慢支系",
+      "path": "novel/volumes/12-next-calibration/ch113.md",
+      "hanzi": 6853,
+      "draft_finished": true,
+      "sha256": "90b7f651eb145dbf2fd5197550de27df293fe40d8fceecbd20c73efc96864b31"
     }
   ]
 }

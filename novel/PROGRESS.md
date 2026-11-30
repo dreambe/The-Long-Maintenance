@@ -4,11 +4,11 @@
 
 **状态：未完稿。**
 
-- 已完成章节：81 / 120。
-- 已完成章节正文：685,484 纯汉字。
-- 包括写作中的章节，当前已落盘正文：685,484 纯汉字。
+- 已完成章节：98 / 120。
+- 已完成章节正文：826,735 纯汉字。
+- 包括写作中的章节，当前已落盘正文：835,133 纯汉字。
 - 超过百万字的最低门槛：1,000,001 纯汉字。
-- 按已完成章节计算，仍差至少：314,517 纯汉字。
+- 按已完成章节计算，仍差至少：173,266 纯汉字。
 
 完成标记只表示作者完成该章初稿，不代替跨章校对或出版级质量验收。
 
@@ -88,13 +88,33 @@
 | 072 | [第072章 纯度](volumes/08-slower-core/ch072.md) | 6,018 | 初稿完成 |
 | 073 | [第073章 制造测量的工具](volumes/08-slower-core/ch073.md) | 8,159 | 初稿完成 |
 | 074 | [第074章 失效批次](volumes/08-slower-core/ch074.md) | 7,753 | 初稿完成 |
+| 075 | [第075章 足够小的程序](volumes/08-slower-core/ch075.md) | 9,721 | 初稿完成 |
+| 076 | [第076章 大而缓慢](volumes/08-slower-core/ch076.md) | 9,052 | 初稿完成 |
+| 077 | [第077章 无法同时保留](volumes/08-slower-core/ch077.md) | 8,887 | 初稿完成 |
+| 078 | [第078章 重叠运行](volumes/08-slower-core/ch078.md) | 8,304 | 初稿完成 |
+| 079 | 第079章 切断 | 4,426 | 写作中 |
 | 081 | [第081章 品位](volumes/09-unsettled-account/ch081.md) | 6,321 | 初稿完成 |
 | 082 | [第082章 继承范围](volumes/09-unsettled-account/ch082.md) | 6,605 | 初稿完成 |
 | 083 | [第083章 关闭建议](volumes/09-unsettled-account/ch083.md) | 5,422 | 初稿完成 |
 | 084 | [第084章 较短的期限](volumes/09-unsettled-account/ch084.md) | 7,184 | 初稿完成 |
+| 085 | [第085章 旧误差](volumes/09-unsettled-account/ch085.md) | 7,626 | 初稿完成 |
+| 086 | [第086章 没有新增读数](volumes/09-unsettled-account/ch086.md) | 7,094 | 初稿完成 |
+| 087 | [第087章 另一份预算](volumes/09-unsettled-account/ch087.md) | 7,591 | 初稿完成 |
+| 088 | [第088章 可修改的理由](volumes/09-unsettled-account/ch088.md) | 8,595 | 初稿完成 |
+| 089 | 第089章 配额 | 2,138 | 写作中 |
+| 091 | [第091章 最后的高品位层](volumes/10-migration-table/ch091.md) | 9,481 | 初稿完成 |
+| 092 | [第092章 回收率](volumes/10-migration-table/ch092.md) | 8,793 | 初稿完成 |
+| 093 | [第093章 更远的试样](volumes/10-migration-table/ch093.md) | 9,267 | 初稿完成 |
+| 094 | [第094章 运输中的损耗](volumes/10-migration-table/ch094.md) | 9,191 | 初稿完成 |
+| 095 | 第095章 缩小的工作集 | 1,834 | 写作中 |
 | 101 | [第101章 散热面积](volumes/11-heat-must-leave/ch101.md) | 7,225 | 初稿完成 |
 | 102 | [第102章 工质](volumes/11-heat-must-leave/ch102.md) | 7,463 | 初稿完成 |
 | 103 | [第103章 离地之前](volumes/11-heat-must-leave/ch103.md) | 6,806 | 初稿完成 |
+| 104 | [第104章 损失的一级](volumes/11-heat-must-leave/ch104.md) | 8,426 | 初稿完成 |
+| 105 | [第105章 返回的时差](volumes/11-heat-must-leave/ch105.md) | 8,416 | 初稿完成 |
+| 111 | [第111章 发起者之后](volumes/12-next-calibration/ch111.md) | 7,231 | 初稿完成 |
+| 112 | [第112章 修改过的期限](volumes/12-next-calibration/ch112.md) | 6,723 | 初稿完成 |
+| 113 | [第113章 慢支系](volumes/12-next-calibration/ch113.md) | 6,853 | 初稿完成 |
 
 ## 统计边界
 
