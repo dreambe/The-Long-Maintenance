@@ -4,9 +4,9 @@
 
 **状态：正式重写中，未完稿。**
 
-- 初稿完成章节：49 / 120。
-- 完成章节正文：388,468 纯汉字。
-- 连同写作中的章节，已落盘正文：400,947 纯汉字。
+- 初稿完成章节：67 / 120。
+- 完成章节正文：531,672 纯汉字。
+- 连同写作中的章节，已落盘正文：543,698 纯汉字。
 - 全书最低门槛：1,000,001 纯汉字。
 
 完成状态来自作者完成回执并核对文件摘要及实际字数；修改后需重新核定。初稿完成不等于出版级逐句编辑。
@@ -28,7 +28,11 @@
 | 013 | [第013章　完整的一次](volumes/02-second-hands/ch013.md) | 7,261 | 初稿完成 |
 | 014 | [第014章　第二次启动](volumes/02-second-hands/ch014.md) | 9,407 | 初稿完成 |
 | 015 | [第015章　相反的结果](volumes/02-second-hands/ch015.md) | 7,848 | 初稿完成 |
-| 016 | 第016章　炉群 | 6,902 | 写作中 |
+| 016 | [第016章　炉群](volumes/02-second-hands/ch016.md) | 10,018 | 初稿完成 |
+| 017 | [第017章　从矿到核](volumes/02-second-hands/ch017.md) | 8,982 | 初稿完成 |
+| 018 | [第018章　不相同的同款](volumes/02-second-hands/ch018.md) | 8,111 | 初稿完成 |
+| 019 | [第019章　两个地址](volumes/02-second-hands/ch019.md) | 7,855 | 初稿完成 |
+| 020 | [第020章　第二代](volumes/02-second-hands/ch020.md) | 8,765 | 初稿完成 |
 | 041 | [第四十一章　切削面以下](volumes/05-no-returnees/ch041.md) | 9,055 | 初稿完成 |
 | 042 | [第四十二章　三份余量](volumes/05-no-returnees/ch042.md) | 8,987 | 初稿完成 |
 | 043 | [第四十三章　另一道孔](volumes/05-no-returnees/ch043.md) | 5,960 | 初稿完成 |
@@ -44,6 +48,11 @@
 | 053 | [第五十三章　两端的损耗](volumes/06-strata-and-orbits/ch053.md) | 6,678 | 初稿完成 |
 | 054 | [第五十四章　一个慢周期](volumes/06-strata-and-orbits/ch054.md) | 8,465 | 初稿完成 |
 | 055 | [第五十五章　工艺层](volumes/06-strata-and-orbits/ch055.md) | 8,267 | 初稿完成 |
+| 056 | [第五十六章　被保住的膜](volumes/06-strata-and-orbits/ch056.md) | 6,102 | 初稿完成 |
+| 057 | [第五十七章　撤去一项保持](volumes/06-strata-and-orbits/ch057.md) | 5,954 | 初稿完成 |
+| 058 | [第五十八章　恢复完成](volumes/06-strata-and-orbits/ch058.md) | 8,441 | 初稿完成 |
+| 059 | [第五十九章　重新接入的不是空缺](volumes/06-strata-and-orbits/ch059.md) | 7,533 | 初稿完成 |
+| 060 | 第六十章　穿过第三处 | 7,778 | 写作中 |
 | 081 | [第八十一章　未编号的偏移](volumes/09-first-messages/ch081.md) | 9,292 | 初稿完成 |
 | 082 | [第八十二章　足够慢的来物](volumes/09-first-messages/ch082.md) | 9,047 | 初稿完成 |
 | 083 | [第八十三章　借来的冷端](volumes/09-first-messages/ch083.md) | 7,711 | 初稿完成 |
@@ -58,12 +67,21 @@
 | 092 | [第九十二章 轨道旁的工厂](volumes/10-arrivals/ch092.md) | 8,320 | 初稿完成 |
 | 093 | [第九十三章 还有别的工位](volumes/10-arrivals/ch093.md) | 8,291 | 初稿完成 |
 | 094 | [第九十四章 热不能延期](volumes/10-arrivals/ch094.md) | 8,610 | 初稿完成 |
-| 095 | 第九十五章 一次愿意的改写 | 5,577 | 写作中 |
+| 095 | [第九十五章 一次愿意的改写](volumes/10-arrivals/ch095.md) | 8,514 | 初稿完成 |
+| 096 | [第九十六章 被改接的次序](volumes/10-arrivals/ch096.md) | 8,506 | 初稿完成 |
+| 097 | [第九十七章 连接的两端](volumes/10-arrivals/ch097.md) | 9,834 | 初稿完成 |
+| 098 | [第九十八章 扩大边界](volumes/10-arrivals/ch098.md) | 7,596 | 初稿完成 |
+| 099 | [第九十九章 逆向的同源](volumes/10-arrivals/ch099.md) | 8,675 | 初稿完成 |
+| 100 | [第一百章 向已经出发者发送](volumes/10-arrivals/ch100.md) | 7,058 | 初稿完成 |
+| 101 | 第一百零一章 先于载荷 | 4,248 | 写作中 |
 | 111 | [第一百一十一章　被取消的旧路线](volumes/12-no-return-address/ch111.md) | 10,247 | 初稿完成 |
 | 112 | [第一百一十二章　光离开以后](volumes/12-no-return-address/ch112.md) | 8,902 | 初稿完成 |
 | 113 | [第一百一十三章　这一层的后面](volumes/12-no-return-address/ch113.md) | 8,847 | 初稿完成 |
 | 114 | [第一百一十四章　完成一次接续](volumes/12-no-return-address/ch114.md) | 9,697 | 初稿完成 |
-| 115 | [第一百一十五章　没有收到的部分](volumes/12-no-return-address/ch115.md) | 6,955 | 初稿完成 |
+| 115 | [第一百一十五章　没有收到的部分](volumes/12-no-return-address/ch115.md) | 6,961 | 初稿完成 |
+| 116 | [第一百一十六章　折返的末端](volumes/12-no-return-address/ch116.md) | 4,757 | 初稿完成 |
+| 117 | [第一百一十七章　新的请求](volumes/12-no-return-address/ch117.md) | 9,125 | 初稿完成 |
+| 118 | [第一百一十八章　不必同时发生](volumes/12-no-return-address/ch118.md) | 7,372 | 初稿完成 |
 
 ## 核对边界
 
