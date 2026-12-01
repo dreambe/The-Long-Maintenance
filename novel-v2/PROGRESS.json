@@ -3,15 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 69,
-  "finished_chapters": 67,
-  "hanzi_all_written_prose": 543698,
-  "hanzi_in_finished_chapters": 531672,
-  "remaining_hanzi_at_least": 468329,
+  "draft_files": 85,
+  "finished_chapters": 82,
+  "hanzi_all_written_prose": 687833,
+  "hanzi_in_finished_chapters": 667716,
+  "remaining_hanzi_at_least": 332285,
   "missing_finished_chapters": [
-    21,
-    22,
-    23,
     24,
     25,
     26,
@@ -29,10 +26,6 @@
     38,
     39,
     40,
-    60,
-    61,
-    62,
-    63,
     64,
     65,
     66,
@@ -48,20 +41,12 @@
     76,
     77,
     78,
-    79,
-    80,
-    101,
-    102,
-    103,
-    104,
     105,
     106,
     107,
     108,
     109,
-    110,
-    119,
-    120
+    110
   ],
   "duplicate_chapter_numbers": [],
   "repeated_long_paragraph_locations": [],
@@ -229,6 +214,38 @@
       "draft_finished": true
     },
     {
+      "chapter": 21,
+      "title": "第021章　异地",
+      "path": "volumes/03-two-departures/ch021.md",
+      "hanzi": 9374,
+      "sha256": "c6f6eab5e7a5f271b11aad114e5c04db5dbf2645efd842b2f09b8ffc039d6edf",
+      "draft_finished": true
+    },
+    {
+      "chapter": 22,
+      "title": "第022章　共同冷端",
+      "path": "volumes/03-two-departures/ch022.md",
+      "hanzi": 8043,
+      "sha256": "185b8959e3e9151940320a395e9e9511cf778a7ff0cabdb7cff5590ee702d067",
+      "draft_finished": true
+    },
+    {
+      "chapter": 23,
+      "title": "第023章　同一批次",
+      "path": "volumes/03-two-departures/ch023.md",
+      "hanzi": 7340,
+      "sha256": "0ca14572c861dd9b6d1637cde1ea9a6df775a0a9e0887d5482d6696273fadbcf",
+      "draft_finished": true
+    },
+    {
+      "chapter": 24,
+      "title": "第024章　相同的断面",
+      "path": "volumes/03-two-departures/ch024.md",
+      "hanzi": 7405,
+      "sha256": "1714dfa805fb7d4944043944d5be66489e718b5deda00bbad1a40717830f4724",
+      "draft_finished": false
+    },
+    {
       "chapter": 41,
       "title": "第四十一章　切削面以下",
       "path": "volumes/05-no-returnees/ch041.md",
@@ -386,7 +403,55 @@
       "path": "volumes/06-strata-and-orbits/ch060.md",
       "hanzi": 7778,
       "sha256": "b041e319b5eb732ae5c3aea40f02b786acff861bdf95398516bada263d5bb584",
+      "draft_finished": true
+    },
+    {
+      "chapter": 61,
+      "title": "第六十一章　同一块底层",
+      "path": "volumes/07-shared-damage/ch061.md",
+      "hanzi": 9375,
+      "sha256": "f3a53724621ae43e484523d3f999b8cc5916bd0da36f62549933427662dbadce",
+      "draft_finished": true
+    },
+    {
+      "chapter": 62,
+      "title": "第六十二章　排除过的范围",
+      "path": "volumes/07-shared-damage/ch062.md",
+      "hanzi": 8539,
+      "sha256": "686ea3ee8d40bae73b00e0cd5c0a35f346bbacca24a972efaf8d993c44dd899f",
+      "draft_finished": true
+    },
+    {
+      "chapter": 63,
+      "title": "第六十三章　已搬走的工场",
+      "path": "volumes/07-shared-damage/ch063.md",
+      "hanzi": 10062,
+      "sha256": "ecefbc2ce9a7ae4680c73e1854707cbb5ae3d2d5796130f53ce6047cd010d747",
+      "draft_finished": true
+    },
+    {
+      "chapter": 64,
+      "title": "第六十四章　等待也会改变",
+      "path": "volumes/07-shared-damage/ch064.md",
+      "hanzi": 4928,
+      "sha256": "a92b5e515942c56ca6a8d19ba6ba74026f10dd10fbd253cdbb7f7eedcda2edfc",
       "draft_finished": false
+    },
+    {
+      "chapter": 79,
+      "title": "第七十九章　更大的散热面",
+      "path": "volumes/08-new-bodies/ch079.md",
+      "hanzi": 10328,
+      "sha256": "a534afd9ff265a7a8975ef404aca2dc824c1b6dba789360f1ebcac874e53fbc9",
+      "draft_finished": true
+    },
+    {
+      "chapter": 80,
+      "title": "第八十章　无须一个答案",
+      "path": "volumes/08-new-bodies/ch080.md",
+      "hanzi": 11156,
+      "sha256": "50852709be8cd703e3235cd96ad16b82848c35fa81993c6c09406dd07e161d77",
+      "draft_finished": true
     },
     {
       "chapter": 81,
@@ -552,8 +617,40 @@
       "chapter": 101,
       "title": "第一百零一章 先于载荷",
       "path": "volumes/11-after-ceasefire/ch101.md",
-      "hanzi": 4248,
-      "sha256": "c36ec9799f3621a56bb71e958f14dbd44acb5ca97ce72b2d1018f319bf4634ab",
+      "hanzi": 9870,
+      "sha256": "595eeb5f3444e8a52810548dbf07c1b3110387ac6f2f76991c85b0f17db85cba",
+      "draft_finished": true
+    },
+    {
+      "chapter": 102,
+      "title": "第一百零二章 旁路全长",
+      "path": "volumes/11-after-ceasefire/ch102.md",
+      "hanzi": 9672,
+      "sha256": "7ec24a4b83948b525883f2aab269385a932779a785786a834ce268d3f6770a92",
+      "draft_finished": true
+    },
+    {
+      "chapter": 103,
+      "title": "第一百零三章 愿意迁移的部分",
+      "path": "volumes/11-after-ceasefire/ch103.md",
+      "hanzi": 9607,
+      "sha256": "c7fb22799ba868b1b911e819564ccb7201e151c279295e0fba2951e7ece1d5fd",
+      "draft_finished": true
+    },
+    {
+      "chapter": 104,
+      "title": "第一百零四章 仍在原处",
+      "path": "volumes/11-after-ceasefire/ch104.md",
+      "hanzi": 8662,
+      "sha256": "2d9224fcd71bb9f56cc7e57c852ae8339f33a041335bd75eb3e0a61d92cd8ce2",
+      "draft_finished": true
+    },
+    {
+      "chapter": 105,
+      "title": "第一百零五章 共同的迟到",
+      "path": "volumes/11-after-ceasefire/ch105.md",
+      "hanzi": 7784,
+      "sha256": "68bce60587aa377c18c79ea16ffd16935880dab61e1030b0ef43c7b2086d628e",
       "draft_finished": false
     },
     {
@@ -618,6 +715,22 @@
       "path": "volumes/12-no-return-address/ch118.md",
       "hanzi": 7372,
       "sha256": "88b2b23c698cda4224207a1f464e66fa87246a582f7c31d1cc70d0d29e9a14f2",
+      "draft_finished": true
+    },
+    {
+      "chapter": 119,
+      "title": "第一百一十九章　离开的制造",
+      "path": "volumes/12-no-return-address/ch119.md",
+      "hanzi": 8440,
+      "sha256": "fe866535cdd2fff04034a887c1e1f11b61996fc07df01fa3c6d40664f13c20b9",
+      "draft_finished": true
+    },
+    {
+      "chapter": 120,
+      "title": "第一百二十章　没有总返回地址",
+      "path": "volumes/12-no-return-address/ch120.md",
+      "hanzi": 7798,
+      "sha256": "daf5eadb9ae317b29c5c00324085df24c555fc1c55d28ddd87387074b41a02d3",
       "draft_finished": true
     }
   ]

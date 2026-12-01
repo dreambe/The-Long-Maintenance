@@ -43,5 +43,10 @@
     "sha256": "4a00adf4676223421231eb93badc20df637f54a3ba11e2173fcd6b727bb5f0dd",
     "body_han": 7533,
     "status": "draft_complete"
+  },
+  "060": {
+    "sha256": "b041e319b5eb732ae5c3aea40f02b786acff861bdf95398516bada263d5bb584",
+    "body_han": 7778,
+    "status": "draft_complete"
   }
 }

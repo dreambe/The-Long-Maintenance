@@ -1,0 +1,17 @@
+{
+  "021": {
+    "sha256": "c6f6eab5e7a5f271b11aad114e5c04db5dbf2645efd842b2f09b8ffc039d6edf",
+    "body_han": 9374,
+    "status": "draft_complete"
+  },
+  "022": {
+    "sha256": "185b8959e3e9151940320a395e9e9511cf778a7ff0cabdb7cff5590ee702d067",
+    "body_han": 8043,
+    "status": "draft_complete"
+  },
+  "023": {
+    "sha256": "0ca14572c861dd9b6d1637cde1ea9a6df775a0a9e0887d5482d6696273fadbcf",
+    "body_han": 7340,
+    "status": "draft_complete"
+  }
+}

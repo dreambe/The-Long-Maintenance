@@ -1,0 +1,22 @@
+{
+  "101": {
+    "sha256": "595eeb5f3444e8a52810548dbf07c1b3110387ac6f2f76991c85b0f17db85cba",
+    "body_han": 9870,
+    "status": "draft_complete"
+  },
+  "102": {
+    "sha256": "7ec24a4b83948b525883f2aab269385a932779a785786a834ce268d3f6770a92",
+    "body_han": 9672,
+    "status": "draft_complete"
+  },
+  "103": {
+    "sha256": "c7fb22799ba868b1b911e819564ccb7201e151c279295e0fba2951e7ece1d5fd",
+    "body_han": 9607,
+    "status": "draft_complete"
+  },
+  "104": {
+    "sha256": "2d9224fcd71bb9f56cc7e57c852ae8339f33a041335bd75eb3e0a61d92cd8ce2",
+    "body_han": 8662,
+    "status": "draft_complete"
+  }
+}
