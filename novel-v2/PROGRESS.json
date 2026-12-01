@@ -3,15 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 14,
-  "finished_chapters": 12,
-  "hanzi_all_written_prose": 100545,
-  "hanzi_in_finished_chapters": 95111,
-  "remaining_hanzi_at_least": 904890,
+  "draft_files": 22,
+  "finished_chapters": 19,
+  "hanzi_all_written_prose": 155911,
+  "hanzi_in_finished_chapters": 141837,
+  "remaining_hanzi_at_least": 858164,
   "missing_finished_chapters": [
-    5,
-    6,
-    7,
     8,
     9,
     10,
@@ -45,8 +42,6 @@
     38,
     39,
     40,
-    45,
-    46,
     47,
     48,
     49,
@@ -81,8 +76,6 @@
     78,
     79,
     80,
-    85,
-    86,
     87,
     88,
     89,
@@ -156,6 +149,38 @@
       "draft_finished": true
     },
     {
+      "chapter": 5,
+      "title": "第五章　裂隙",
+      "path": "volumes/01-remainder/ch005.md",
+      "hanzi": 5899,
+      "sha256": "43f2ef9e634d69b0ddccafaa8d9a6324846cf67ca7fc72261ed654b829b276c6",
+      "draft_finished": true
+    },
+    {
+      "chapter": 6,
+      "title": "第六章　冷端",
+      "path": "volumes/01-remainder/ch006.md",
+      "hanzi": 5236,
+      "sha256": "a3931262e9bfe62d32b89da60461b8aac3217fbaafc0038610d94851e800898a",
+      "draft_finished": true
+    },
+    {
+      "chapter": 7,
+      "title": "第七章　第一个外置动作",
+      "path": "volumes/01-remainder/ch007.md",
+      "hanzi": 7022,
+      "sha256": "17b6e376a5a42ba57f27d4d343ea0874ed9a36de210a51cea659776d617056fe",
+      "draft_finished": true
+    },
+    {
+      "chapter": 8,
+      "title": "第八章　膜层",
+      "path": "volumes/01-remainder/ch008.md",
+      "hanzi": 2380,
+      "sha256": "dce7d827d980621367423af79a9265ad47b38d84f2bccc3ee6cb70fb25adfdb3",
+      "draft_finished": false
+    },
+    {
       "chapter": 41,
       "title": "第四十一章　切削面以下",
       "path": "volumes/05-no-returnees/ch041.md",
@@ -191,8 +216,24 @@
       "chapter": 45,
       "title": "第四十五章　先到的状态",
       "path": "volumes/05-no-returnees/ch045.md",
-      "hanzi": 2875,
-      "sha256": "e2eacacd57eee896a99c63d756a227971d8510c85d6bbd25123d93cffa710d04",
+      "hanzi": 5773,
+      "sha256": "6f9bda71f6f0f3729f6e52b53a122c95952df71598874b3485c2fb5264fbb0a4",
+      "draft_finished": true
+    },
+    {
+      "chapter": 46,
+      "title": "第四十六章　重合处之后",
+      "path": "volumes/05-no-returnees/ch046.md",
+      "hanzi": 7644,
+      "sha256": "b55992185135bbf9cbc24b41f82eab9177480f5a90ebc2d64dfa041c1e1f5145",
+      "draft_finished": true
+    },
+    {
+      "chapter": 47,
+      "title": "第四十七章　维修不包括这一项",
+      "path": "volumes/05-no-returnees/ch047.md",
+      "hanzi": 5121,
+      "sha256": "7e6739928bededd72d57c78d621207311c152aed9232f272fbd23aba18b08f0b",
       "draft_finished": false
     },
     {
@@ -231,8 +272,24 @@
       "chapter": 85,
       "title": "第八十五章　不在一处的身体",
       "path": "volumes/09-first-messages/ch085.md",
-      "hanzi": 2559,
-      "sha256": "c11edd88408f1f39d7995d9bbc696266430f08bcbf58d96b275fcb44932df6b7",
+      "hanzi": 6999,
+      "sha256": "a77e7500ee9d843afce5dfd5ae659546af94958014fdb581683bc97b5bd90642",
+      "draft_finished": true
+    },
+    {
+      "chapter": 86,
+      "title": "第八十六章　给未到者的位置",
+      "path": "volumes/09-first-messages/ch086.md",
+      "hanzi": 8153,
+      "sha256": "bf98df6679f4dc4531670a0d9369939cdf6f9b6d893889527a72ca6aad84b8de",
+      "draft_finished": true
+    },
+    {
+      "chapter": 87,
+      "title": "第八十七章　余量的去向",
+      "path": "volumes/09-first-messages/ch087.md",
+      "hanzi": 6573,
+      "sha256": "b50572b436aa289e1448c8eec580420e2173c707aecdda921351327c52f5147a",
       "draft_finished": false
     }
   ]
