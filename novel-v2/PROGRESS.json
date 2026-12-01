@@ -3,15 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 22,
-  "finished_chapters": 19,
-  "hanzi_all_written_prose": 155911,
-  "hanzi_in_finished_chapters": 141837,
-  "remaining_hanzi_at_least": 858164,
+  "draft_files": 32,
+  "finished_chapters": 30,
+  "hanzi_all_written_prose": 241466,
+  "hanzi_in_finished_chapters": 230134,
+  "remaining_hanzi_at_least": 769867,
   "missing_finished_chapters": [
-    8,
-    9,
-    10,
     11,
     12,
     13,
@@ -42,9 +39,6 @@
     38,
     39,
     40,
-    47,
-    48,
-    49,
     50,
     51,
     52,
@@ -76,9 +70,6 @@
     78,
     79,
     80,
-    87,
-    88,
-    89,
     90,
     91,
     92,
@@ -100,8 +91,6 @@
     108,
     109,
     110,
-    111,
-    112,
     113,
     114,
     115,
@@ -176,8 +165,32 @@
       "chapter": 8,
       "title": "第八章　膜层",
       "path": "volumes/01-remainder/ch008.md",
-      "hanzi": 2380,
-      "sha256": "dce7d827d980621367423af79a9265ad47b38d84f2bccc3ee6cb70fb25adfdb3",
+      "hanzi": 6392,
+      "sha256": "f3f103dc3c37fb19d6d2dcb29b76d442766bbf24f33df305991f568afe5a4313",
+      "draft_finished": true
+    },
+    {
+      "chapter": 9,
+      "title": "第九章　反向流",
+      "path": "volumes/01-remainder/ch009.md",
+      "hanzi": 5925,
+      "sha256": "0721b20ca12a2cf0614de5d1bf798d0c04c9731954712fd90352b579d7dc265c",
+      "draft_finished": true
+    },
+    {
+      "chapter": 10,
+      "title": "第010章　继续",
+      "path": "volumes/01-remainder/ch010.md",
+      "hanzi": 5688,
+      "sha256": "8c6a18bb93b26f93aab88af8d1a5cee89edf0fd46612d6c48adcd100f4a204d9",
+      "draft_finished": true
+    },
+    {
+      "chapter": 11,
+      "title": "第011章　工人",
+      "path": "volumes/02-second-hands/ch011.md",
+      "hanzi": 4423,
+      "sha256": "56139be29aff5dcb80d49d3f14b531349426b83b3e693124ec58b6d4eabc1f67",
       "draft_finished": false
     },
     {
@@ -232,8 +245,32 @@
       "chapter": 47,
       "title": "第四十七章　维修不包括这一项",
       "path": "volumes/05-no-returnees/ch047.md",
-      "hanzi": 5121,
-      "sha256": "7e6739928bededd72d57c78d621207311c152aed9232f272fbd23aba18b08f0b",
+      "hanzi": 7679,
+      "sha256": "73ffafc616f3e63f339f04cbdbb51ef521d0708414b29e38b503737fb099598b",
+      "draft_finished": true
+    },
+    {
+      "chapter": 48,
+      "title": "第四十八章　源端未停",
+      "path": "volumes/05-no-returnees/ch048.md",
+      "hanzi": 7323,
+      "sha256": "7c41945902b7a11e54b612530fda36846ab8b7b2d31023d5c544097b01c7f763",
+      "draft_finished": true
+    },
+    {
+      "chapter": 49,
+      "title": "第四十九章　被拆走的路线",
+      "path": "volumes/05-no-returnees/ch049.md",
+      "hanzi": 8642,
+      "sha256": "eb58d3e15a529c956fb62a42a925d95f3508c4244ed867cdf1252b1679846d90",
+      "draft_finished": true
+    },
+    {
+      "chapter": 50,
+      "title": "第五十章　多个返回地址",
+      "path": "volumes/05-no-returnees/ch050.md",
+      "hanzi": 6909,
+      "sha256": "6067957685ae87a904279fa18946db074c3b7d8554a9bf84f41de9b3c670d128",
       "draft_finished": false
     },
     {
@@ -288,9 +325,41 @@
       "chapter": 87,
       "title": "第八十七章　余量的去向",
       "path": "volumes/09-first-messages/ch087.md",
-      "hanzi": 6573,
-      "sha256": "b50572b436aa289e1448c8eec580420e2173c707aecdda921351327c52f5147a",
-      "draft_finished": false
+      "hanzi": 8544,
+      "sha256": "a5819953de5e8dbfce4388fc124aa304c55343196182101f64ed6c15a4a91968",
+      "draft_finished": true
+    },
+    {
+      "chapter": 88,
+      "title": "第八十八章　过去的路",
+      "path": "volumes/09-first-messages/ch088.md",
+      "hanzi": 8605,
+      "sha256": "0f746d3e106d86fd42b0e3f3d2232f9cfd63a1fad0e432a8da3d292839b15267",
+      "draft_finished": true
+    },
+    {
+      "chapter": 89,
+      "title": "第八十九章 先做成的事",
+      "path": "volumes/09-first-messages/ch089.md",
+      "hanzi": 10339,
+      "sha256": "853c4e579b12f41ab5da2cf12c073011636668c812b0ae007120c020e9e5b991",
+      "draft_finished": true
+    },
+    {
+      "chapter": 111,
+      "title": "第一百一十一章　被取消的旧路线",
+      "path": "volumes/12-no-return-address/ch111.md",
+      "hanzi": 10247,
+      "sha256": "ffd3ffd4620019e0869b5f4ab4d03b38c40f478b36eef402b97e94d2e2c2bd98",
+      "draft_finished": true
+    },
+    {
+      "chapter": 112,
+      "title": "第一百一十二章　光离开以后",
+      "path": "volumes/12-no-return-address/ch112.md",
+      "hanzi": 8913,
+      "sha256": "bbd0b272ddd44e54c01832a59cd6f23d6ab6efd9ba22f795fdfd6e6154cd4fd7",
+      "draft_finished": true
     }
   ]
 }

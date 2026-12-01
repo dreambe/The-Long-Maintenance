@@ -6,7 +6,8 @@
 
 - rewrite_early：001—040，目录01-remainder、02-second-hands、03-two-departures、04-after-disconnection。
 - rewrite_middle：041—080，目录05-no-returnees、06-strata-and-orbits、07-shared-damage、08-new-bodies。
-- rewrite_late：081—120，目录09-first-messages、10-arrivals、11-after-ceasefire、12-no-return-address。
+- rewrite_late：081—110，目录09-first-messages、10-arrivals、11-after-ceasefire。
+- root直接写作：111—120，目录12-no-return-address；跨卷交接与rewrite_late同步。
 - root：统一连续性、抽读、统计/阅读版、入口、提交。作者仅在自己卷和对应细纲写，不自行git提交。
 
 CANON为跨卷硬约束，MASTERPLAN为总纲，planning三份文件为120章具体事件。章长9000—11000是目标，允许按事件容量变化；每卷约9万，不能补重复说明凑字。完整书稿仍必须超过百万。
