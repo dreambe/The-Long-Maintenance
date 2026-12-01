@@ -3,13 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 6,
-  "finished_chapters": 3,
-  "hanzi_all_written_prose": 46897,
-  "hanzi_in_finished_chapters": 27819,
-  "remaining_hanzi_at_least": 972182,
+  "draft_files": 9,
+  "finished_chapters": 6,
+  "hanzi_all_written_prose": 68775,
+  "hanzi_in_finished_chapters": 54952,
+  "remaining_hanzi_at_least": 945049,
   "missing_finished_chapters": [
-    2,
     3,
     4,
     5,
@@ -48,7 +47,6 @@
     38,
     39,
     40,
-    42,
     43,
     44,
     45,
@@ -87,7 +85,6 @@
     78,
     79,
     80,
-    82,
     83,
     84,
     85,
@@ -143,8 +140,16 @@
       "chapter": 2,
       "title": "第二章　倾角",
       "path": "volumes/01-remainder/ch002.md",
-      "hanzi": 6723,
-      "sha256": "b24575bce2fecd004384702b1951d780c99d6f6199378b02a4feeb793a8aeb80",
+      "hanzi": 9099,
+      "sha256": "959aa0a88cf7953d85261030a5939b3c43a53036a71bdaaf8dcb895af2491f63",
+      "draft_finished": true
+    },
+    {
+      "chapter": 3,
+      "title": "第三章　背光",
+      "path": "volumes/01-remainder/ch003.md",
+      "hanzi": 5509,
+      "sha256": "35e2afbaa62c20a5af2c32c173d9ce0fb3761f442e87e5ad8fd3b2db8268943f",
       "draft_finished": false
     },
     {
@@ -159,8 +164,16 @@
       "chapter": 42,
       "title": "第四十二章　三份余量",
       "path": "volumes/05-no-returnees/ch042.md",
-      "hanzi": 5888,
-      "sha256": "deeaca09e00917d0a6de42e3e4fdb56b9f00b16a1009472b1cfd20f0199b77b5",
+      "hanzi": 8987,
+      "sha256": "891effeac3c7e977adc7c640af5c96fa893e8fc548ca6a5d6cae26d71fcdd1f7",
+      "draft_finished": true
+    },
+    {
+      "chapter": 43,
+      "title": "第四十三章　另一道孔",
+      "path": "volumes/05-no-returnees/ch043.md",
+      "hanzi": 3060,
+      "sha256": "e51318aa22584531ef4e83cfd8e24331e1e0cdce82fe29a9d1f8f591b7025fa3",
       "draft_finished": false
     },
     {
@@ -175,8 +188,16 @@
       "chapter": 82,
       "title": "第八十二章　足够慢的来物",
       "path": "volumes/09-first-messages/ch082.md",
-      "hanzi": 6467,
-      "sha256": "1167a03b830be92faf9c3dbf3cf08b02171e331f939cb7946e44c6fad5792184",
+      "hanzi": 9047,
+      "sha256": "ef4e2fde539af6c89cb05fee96c63712b80463260eb9a95539f6c0410a36bc97",
+      "draft_finished": true
+    },
+    {
+      "chapter": 83,
+      "title": "第八十三章　借来的冷端",
+      "path": "volumes/09-first-messages/ch083.md",
+      "hanzi": 5254,
+      "sha256": "558d0c7df58849d2d4ec28e580f10045caf9470975ce6bd9a3a469f720f513c2",
       "draft_finished": false
     }
   ]

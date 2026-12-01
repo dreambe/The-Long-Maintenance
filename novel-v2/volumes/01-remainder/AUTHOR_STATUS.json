@@ -1,0 +1,12 @@
+{
+  "001": {
+    "sha256": "d52edb02912128e9e989a6fc9f75b3de25c10c0d9e0878e7c2dede24a04cc1ff",
+    "body_han": 9472,
+    "status": "draft_complete"
+  },
+  "002": {
+    "sha256": "959aa0a88cf7953d85261030a5939b3c43a53036a71bdaaf8dcb895af2491f63",
+    "body_han": 9099,
+    "status": "draft_complete"
+  }
+}
