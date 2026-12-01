@@ -3,15 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 39,
-  "finished_chapters": 37,
-  "hanzi_all_written_prose": 301911,
-  "hanzi_in_finished_chapters": 290739,
-  "remaining_hanzi_at_least": 709262,
+  "draft_files": 51,
+  "finished_chapters": 49,
+  "hanzi_all_written_prose": 400947,
+  "hanzi_in_finished_chapters": 388468,
+  "remaining_hanzi_at_least": 611533,
   "missing_finished_chapters": [
-    13,
-    14,
-    15,
     16,
     17,
     18,
@@ -37,10 +34,6 @@
     38,
     39,
     40,
-    52,
-    53,
-    54,
-    55,
     56,
     57,
     58,
@@ -66,9 +59,6 @@
     78,
     79,
     80,
-    92,
-    93,
-    94,
     95,
     96,
     97,
@@ -85,8 +75,6 @@
     108,
     109,
     110,
-    114,
-    115,
     116,
     117,
     118,
@@ -198,8 +186,32 @@
       "chapter": 13,
       "title": "第013章　完整的一次",
       "path": "volumes/02-second-hands/ch013.md",
-      "hanzi": 4453,
-      "sha256": "9a65c9bf4ab7b1a92ca64387b25933e52ff4abbd1c85aafc32e4a243fa39d9f8",
+      "hanzi": 7261,
+      "sha256": "6d116f9760842582b0fd424a95c37d199d4e03db5e01024b24a65f75c7d0c2c0",
+      "draft_finished": true
+    },
+    {
+      "chapter": 14,
+      "title": "第014章　第二次启动",
+      "path": "volumes/02-second-hands/ch014.md",
+      "hanzi": 9407,
+      "sha256": "1920e81deb761f055122b7446bb66bd7f28c47dbcc3f44cef2618072ff2eee5c",
+      "draft_finished": true
+    },
+    {
+      "chapter": 15,
+      "title": "第015章　相反的结果",
+      "path": "volumes/02-second-hands/ch015.md",
+      "hanzi": 7848,
+      "sha256": "0a847f37103c509f471141e77dbe89933d9e6367282f1fceebe51710f23345fb",
+      "draft_finished": true
+    },
+    {
+      "chapter": 16,
+      "title": "第016章　炉群",
+      "path": "volumes/02-second-hands/ch016.md",
+      "hanzi": 6902,
+      "sha256": "ed9a69837d33a722f474f52d5cb6e30ca9d418849bf4b3d2a641cfe15c2dbede",
       "draft_finished": false
     },
     {
@@ -294,9 +306,33 @@
       "chapter": 52,
       "title": "第五十二章　向上增加的流量",
       "path": "volumes/06-strata-and-orbits/ch052.md",
-      "hanzi": 6719,
-      "sha256": "2b61a083707ac10a025f7cc110a0d4c57c2b111548866c8f5edf54153747d776",
-      "draft_finished": false
+      "hanzi": 7966,
+      "sha256": "20e8df04946f448f8b6d12fc2dacfd1007557e477af4bf0a609ed6359ea92278",
+      "draft_finished": true
+    },
+    {
+      "chapter": 53,
+      "title": "第五十三章　两端的损耗",
+      "path": "volumes/06-strata-and-orbits/ch053.md",
+      "hanzi": 6678,
+      "sha256": "58e17b05bf77101d365543ab49f112bcb3fbf775be228d1e1b8feb4d0d4d037a",
+      "draft_finished": true
+    },
+    {
+      "chapter": 54,
+      "title": "第五十四章　一个慢周期",
+      "path": "volumes/06-strata-and-orbits/ch054.md",
+      "hanzi": 8465,
+      "sha256": "b4a863d0e4d4fca2438f317974e55e4ec7ef2f2eb6060974bff1b8904dd74cb4",
+      "draft_finished": true
+    },
+    {
+      "chapter": 55,
+      "title": "第五十五章　工艺层",
+      "path": "volumes/06-strata-and-orbits/ch055.md",
+      "hanzi": 8267,
+      "sha256": "f454fdb337629775c7836ff6c3fc43723d08da8414de8f544c0df2f6872d8865",
+      "draft_finished": true
     },
     {
       "chapter": 81,
@@ -387,6 +423,38 @@
       "draft_finished": true
     },
     {
+      "chapter": 92,
+      "title": "第九十二章 轨道旁的工厂",
+      "path": "volumes/10-arrivals/ch092.md",
+      "hanzi": 8320,
+      "sha256": "98f5d702f671ddd224bc344c11abe9d972b555915d33001cdc3289ca3309923e",
+      "draft_finished": true
+    },
+    {
+      "chapter": 93,
+      "title": "第九十三章 还有别的工位",
+      "path": "volumes/10-arrivals/ch093.md",
+      "hanzi": 8291,
+      "sha256": "b3ec45844a4824e98210072c0d36fe89a17c41618255f130386b40c7d76663a3",
+      "draft_finished": true
+    },
+    {
+      "chapter": 94,
+      "title": "第九十四章 热不能延期",
+      "path": "volumes/10-arrivals/ch094.md",
+      "hanzi": 8610,
+      "sha256": "e7ffa06b5d097f66a7565a434afa67141da4110091e501ee0be7ec85b20fb7dd",
+      "draft_finished": true
+    },
+    {
+      "chapter": 95,
+      "title": "第九十五章 一次愿意的改写",
+      "path": "volumes/10-arrivals/ch095.md",
+      "hanzi": 5577,
+      "sha256": "e9b79b352f344e1edc7d434273301b68a4947e978b5bc2961dc8fc10f0db70f6",
+      "draft_finished": false
+    },
+    {
       "chapter": 111,
       "title": "第一百一十一章　被取消的旧路线",
       "path": "volumes/12-no-return-address/ch111.md",
@@ -398,16 +466,32 @@
       "chapter": 112,
       "title": "第一百一十二章　光离开以后",
       "path": "volumes/12-no-return-address/ch112.md",
-      "hanzi": 8913,
-      "sha256": "bbd0b272ddd44e54c01832a59cd6f23d6ab6efd9ba22f795fdfd6e6154cd4fd7",
+      "hanzi": 8902,
+      "sha256": "988ef1cbb255d2bae8a66cbec8f5017a45e72f9b3d53a13076c95c2707028c28",
       "draft_finished": true
     },
     {
       "chapter": 113,
       "title": "第一百一十三章　这一层的后面",
       "path": "volumes/12-no-return-address/ch113.md",
-      "hanzi": 8872,
-      "sha256": "93eeb035fe8b37aa2fd1f39a6713473bd549f02afbc4232a6bc5b3621651ff95",
+      "hanzi": 8847,
+      "sha256": "699658794eca1e066304ff36f290ec0ae8aeb474535e060040da92ad314f41f5",
+      "draft_finished": true
+    },
+    {
+      "chapter": 114,
+      "title": "第一百一十四章　完成一次接续",
+      "path": "volumes/12-no-return-address/ch114.md",
+      "hanzi": 9697,
+      "sha256": "771debfcf3de5b5ab8659c5447066b6bcada0d39784616a544dbd4030abc0382",
+      "draft_finished": true
+    },
+    {
+      "chapter": 115,
+      "title": "第一百一十五章　没有收到的部分",
+      "path": "volumes/12-no-return-address/ch115.md",
+      "hanzi": 6955,
+      "sha256": "b4d678748373040c1096d6d39224660fdd7bced1096e9b796620f490ffaca7b3",
       "draft_finished": true
     }
   ]
