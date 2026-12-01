@@ -23,6 +23,7 @@ def collect():
     chapters, numbers = [], []
     occurrences = defaultdict(list)
     forbidden = []
+    editorial = []
     for path in sorted((ROOT / "volumes").glob("*/ch[0-9][0-9][0-9].md")):
         text = path.read_text(encoding="utf-8")
         body = prose(text)
@@ -45,6 +46,10 @@ def collect():
         numbers.append(number)
         if "人类" in body:
             forbidden.append(item["path"])
+        pattern = r"本章|前一章|第[零一二三四五六七八九十百千0-9]+章|本书|读者|作者|小说|正文|大纲|肉眼"
+        for match in re.finditer(pattern, body):
+            editorial.append({"path":item["path"], "term":match.group(),
+                              "context":body[max(0,match.start()-30):match.end()+50]})
         for para in re.split(r"\n\s*\n",body):
             clean = re.sub(r"\s+","",para)
             if hanzi(clean) >= 100:
@@ -55,7 +60,7 @@ def collect():
     finished_total = sum(c["hanzi"] for c in complete)
     duplicate_numbers = sorted(n for n in set(numbers) if numbers.count(n)>1)
     gate = (complete_numbers == EXPECTED and len(numbers)==120 and finished_total>=TARGET
-            and not duplicates and not duplicate_numbers and not forbidden)
+            and not duplicates and not duplicate_numbers and not forbidden and not editorial)
     return {
         "status":"全书完整初稿；达到章节与篇幅门槛，仍须文学审校" if gate else "正式重写中，未完稿",
         "counting_rule":"仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
@@ -67,7 +72,7 @@ def collect():
         "missing_finished_chapters":sorted(EXPECTED-complete_numbers),
         "duplicate_chapter_numbers":duplicate_numbers,
         "repeated_long_paragraph_locations":duplicates,
-        "forbidden_term_locations":forbidden,"chapters":chapters}
+        "forbidden_term_locations":forbidden,"editorial_reference_locations":editorial,"chapters":chapters}
 
 def markdown(result):
     lines=["# 第二版实际正文进度","",

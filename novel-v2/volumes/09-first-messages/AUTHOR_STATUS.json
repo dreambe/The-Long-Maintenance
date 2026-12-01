@@ -8,5 +8,15 @@
     "sha256": "ef4e2fde539af6c89cb05fee96c63712b80463260eb9a95539f6c0410a36bc97",
     "body_han": 9047,
     "status": "draft_complete"
+  },
+  "083": {
+    "sha256": "71874ce75ab6fb99102a02a06fcfda45264d0cdf888034a573a380c8638601ff",
+    "body_han": 7711,
+    "status": "draft_complete"
+  },
+  "084": {
+    "sha256": "53f82ba5cf6265eba16781a1074cdb22bc2d10550c221ee49c6f159a85fc01ee",
+    "body_han": 7418,
+    "status": "draft_complete"
   }
 }

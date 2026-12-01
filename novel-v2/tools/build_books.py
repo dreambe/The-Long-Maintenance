@@ -88,6 +88,7 @@ def main():
         or stats["duplicate_chapter_numbers"]
         or stats["repeated_long_paragraph_locations"]
         or stats["forbidden_term_locations"]
+        or stats["editorial_reference_locations"]
         or stats["hanzi_in_finished_chapters"] < book_stats.TARGET):
         raise SystemExit("Refusing complete edition: manuscript has not passed chapter/length gates.")
     chapters = sorted(stats["chapters"], key=lambda c: c["chapter"])

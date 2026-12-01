@@ -3,14 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 9,
-  "finished_chapters": 6,
-  "hanzi_all_written_prose": 68775,
-  "hanzi_in_finished_chapters": 54952,
-  "remaining_hanzi_at_least": 945049,
+  "draft_files": 14,
+  "finished_chapters": 12,
+  "hanzi_all_written_prose": 100545,
+  "hanzi_in_finished_chapters": 95111,
+  "remaining_hanzi_at_least": 904890,
   "missing_finished_chapters": [
-    3,
-    4,
     5,
     6,
     7,
@@ -47,8 +45,6 @@
     38,
     39,
     40,
-    43,
-    44,
     45,
     46,
     47,
@@ -85,8 +81,6 @@
     78,
     79,
     80,
-    83,
-    84,
     85,
     86,
     87,
@@ -127,6 +121,7 @@
   "duplicate_chapter_numbers": [],
   "repeated_long_paragraph_locations": [],
   "forbidden_term_locations": [],
+  "editorial_reference_locations": [],
   "chapters": [
     {
       "chapter": 1,
@@ -140,17 +135,25 @@
       "chapter": 2,
       "title": "第二章　倾角",
       "path": "volumes/01-remainder/ch002.md",
-      "hanzi": 9099,
-      "sha256": "959aa0a88cf7953d85261030a5939b3c43a53036a71bdaaf8dcb895af2491f63",
+      "hanzi": 9098,
+      "sha256": "e7f3fa2527a33b03ee75c53b4a5c196569ef94d2f7bfbe8d7a5294ef98a9236b",
       "draft_finished": true
     },
     {
       "chapter": 3,
       "title": "第三章　背光",
       "path": "volumes/01-remainder/ch003.md",
-      "hanzi": 5509,
-      "sha256": "35e2afbaa62c20a5af2c32c173d9ce0fb3761f442e87e5ad8fd3b2db8268943f",
-      "draft_finished": false
+      "hanzi": 7235,
+      "sha256": "856e05252b1117000af9402d161946ee930482e96005cc220da38f990ea4b896",
+      "draft_finished": true
+    },
+    {
+      "chapter": 4,
+      "title": "第四章　窄带",
+      "path": "volumes/01-remainder/ch004.md",
+      "hanzi": 6246,
+      "sha256": "e8790820c3e71d36b0bb15f84b05cb90e7462f01e305ff34181c28f250a49b68",
+      "draft_finished": true
     },
     {
       "chapter": 41,
@@ -172,8 +175,24 @@
       "chapter": 43,
       "title": "第四十三章　另一道孔",
       "path": "volumes/05-no-returnees/ch043.md",
-      "hanzi": 3060,
-      "sha256": "e51318aa22584531ef4e83cfd8e24331e1e0cdce82fe29a9d1f8f591b7025fa3",
+      "hanzi": 5960,
+      "sha256": "07fc77379bf5a854aef28d6271e284bc26a5f9fe6a1f10f5c0c269ed501b0ed9",
+      "draft_finished": true
+    },
+    {
+      "chapter": 44,
+      "title": "第四十四章　没有乘客",
+      "path": "volumes/05-no-returnees/ch044.md",
+      "hanzi": 5590,
+      "sha256": "306d4f5cff8c6792425f1eeebb2983949c5fdf745ec503cc135b536486025503",
+      "draft_finished": true
+    },
+    {
+      "chapter": 45,
+      "title": "第四十五章　先到的状态",
+      "path": "volumes/05-no-returnees/ch045.md",
+      "hanzi": 2875,
+      "sha256": "e2eacacd57eee896a99c63d756a227971d8510c85d6bbd25123d93cffa710d04",
       "draft_finished": false
     },
     {
@@ -196,8 +215,24 @@
       "chapter": 83,
       "title": "第八十三章　借来的冷端",
       "path": "volumes/09-first-messages/ch083.md",
-      "hanzi": 5254,
-      "sha256": "558d0c7df58849d2d4ec28e580f10045caf9470975ce6bd9a3a469f720f513c2",
+      "hanzi": 7711,
+      "sha256": "71874ce75ab6fb99102a02a06fcfda45264d0cdf888034a573a380c8638601ff",
+      "draft_finished": true
+    },
+    {
+      "chapter": 84,
+      "title": "第八十四章　第二种抵达",
+      "path": "volumes/09-first-messages/ch084.md",
+      "hanzi": 7418,
+      "sha256": "53f82ba5cf6265eba16781a1074cdb22bc2d10550c221ee49c6f159a85fc01ee",
+      "draft_finished": true
+    },
+    {
+      "chapter": 85,
+      "title": "第八十五章　不在一处的身体",
+      "path": "volumes/09-first-messages/ch085.md",
+      "hanzi": 2559,
+      "sha256": "c11edd88408f1f39d7995d9bbc696266430f08bcbf58d96b275fcb44932df6b7",
       "draft_finished": false
     }
   ]
