@@ -3,5 +3,10 @@
     "sha256": "8ff77dc42048ca3a50c922cd767038a0e1ed4925ec22d535881947bb1cecff48",
     "body_han": 7821,
     "status": "draft_complete"
+  },
+  "072": {
+    "sha256": "fea3a170488753a20a1addf8d11693ccdf510c02e1e27befe26c1d19719e2b6d",
+    "body_han": 9687,
+    "status": "draft_complete"
   }
 }

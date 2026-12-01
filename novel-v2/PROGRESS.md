@@ -4,9 +4,9 @@
 
 **状态：正式重写中，未完稿。**
 
-- 初稿完成章节：109 / 120。
-- 完成章节正文：915,676 纯汉字。
-- 连同写作中的章节，已落盘正文：919,070 纯汉字。
+- 初稿完成章节：117 / 120。
+- 完成章节正文：987,892 纯汉字。
+- 连同写作中的章节，已落盘正文：989,766 纯汉字。
 - 全书最低门槛：1,000,001 纯汉字。
 
 完成状态来自作者完成回执并核对文件摘要及实际字数；修改后需重新核定。初稿完成不等于出版级逐句编辑。
@@ -43,13 +43,16 @@
 | 028 | [第028章　种子](volumes/03-two-departures/ch028.md) | 6,293 | 初稿完成 |
 | 029 | [第029章　第二个方向](volumes/03-two-departures/ch029.md) | 8,882 | 初稿完成 |
 | 030 | [第030章　各自到达](volumes/03-two-departures/ch030.md) | 8,701 | 初稿完成 |
+| 031 | [第031章　断口以下](volumes/04-after-disconnection/ch031.md) | 8,432 | 初稿完成 |
+| 032 | [第032章　离轴](volumes/04-after-disconnection/ch032.md) | 8,737 | 初稿完成 |
+| 035 | [第三十五章　偏移之后](volumes/04-after-disconnection/ch035.md) | 8,280 | 初稿完成 |
 | 036 | [第三十六章　另一条接续](volumes/04-after-disconnection/ch036.md) | 8,105 | 初稿完成 |
 | 037 | [第三十七章　没有派出的设备](volumes/04-after-disconnection/ch037.md) | 8,194 | 初稿完成 |
 | 038 | [第三十八章　分开的载荷](volumes/04-after-disconnection/ch038.md) | 9,941 | 初稿完成 |
 | 039 | [第三十九章　细信号](volumes/04-after-disconnection/ch039.md) | 8,663 | 初稿完成 |
 | 040 | [第四十章　尚未返回](volumes/04-after-disconnection/ch040.md) | 10,863 | 初稿完成 |
-| 041 | [第四十一章　切削面以下](volumes/05-no-returnees/ch041.md) | 9,055 | 初稿完成 |
-| 042 | [第四十二章　三份余量](volumes/05-no-returnees/ch042.md) | 8,987 | 初稿完成 |
+| 041 | [第四十一章　切削面以下](volumes/05-no-returnees/ch041.md) | 9,260 | 初稿完成 |
+| 042 | [第四十二章　三份余量](volumes/05-no-returnees/ch042.md) | 8,988 | 初稿完成 |
 | 043 | [第四十三章　另一道孔](volumes/05-no-returnees/ch043.md) | 5,960 | 初稿完成 |
 | 044 | [第四十四章　没有乘客](volumes/05-no-returnees/ch044.md) | 5,590 | 初稿完成 |
 | 045 | [第四十五章　先到的状态](volumes/05-no-returnees/ch045.md) | 5,773 | 初稿完成 |
@@ -79,9 +82,14 @@
 | 069 | [第六十九章　先造出停战](volumes/07-shared-damage/ch069.md) | 7,555 | 初稿完成 |
 | 070 | [第七十章　可以早付的代价](volumes/07-shared-damage/ch070.md) | 7,734 | 初稿完成 |
 | 071 | [第七十一章　从另一处开始](volumes/08-new-bodies/ch071.md) | 7,821 | 初稿完成 |
+| 072 | [第七十二章　共同运行](volumes/08-new-bodies/ch072.md) | 9,687 | 初稿完成 |
 | 073 | [第七十三章 不同的同时](volumes/08-new-bodies/ch073.md) | 9,979 | 初稿完成 |
-| 074 | 第七十四章 经过自己的身体 | 3,394 | 写作中 |
-| 079 | [第七十九章　更大的散热面](volumes/08-new-bodies/ch079.md) | 10,328 | 初稿完成 |
+| 074 | [第七十四章 经过自己的身体](volumes/08-new-bodies/ch074.md) | 9,248 | 初稿完成 |
+| 075 | [第七十五章 另一处继续的晶层](volumes/08-new-bodies/ch075.md) | 8,990 | 初稿完成 |
+| 076 | [第七十六章 两份有效的历史](volumes/08-new-bodies/ch076.md) | 8,901 | 初稿完成 |
+| 077 | 第七十七章 三种继续 | 1,874 | 写作中 |
+| 078 | [第七十八章　未发生的强制](volumes/08-new-bodies/ch078.md) | 9,736 | 初稿完成 |
+| 079 | [第七十九章　更大的散热面](volumes/08-new-bodies/ch079.md) | 10,325 | 初稿完成 |
 | 080 | [第八十章　无须一个答案](volumes/08-new-bodies/ch080.md) | 11,156 | 初稿完成 |
 | 081 | [第八十一章　未编号的偏移](volumes/09-first-messages/ch081.md) | 9,292 | 初稿完成 |
 | 082 | [第八十二章　足够慢的来物](volumes/09-first-messages/ch082.md) | 9,047 | 初稿完成 |
@@ -116,9 +124,9 @@
 | 111 | [第一百一十一章　被取消的旧路线](volumes/12-no-return-address/ch111.md) | 10,247 | 初稿完成 |
 | 112 | [第一百一十二章　光离开以后](volumes/12-no-return-address/ch112.md) | 8,902 | 初稿完成 |
 | 113 | [第一百一十三章　这一层的后面](volumes/12-no-return-address/ch113.md) | 8,847 | 初稿完成 |
-| 114 | [第一百一十四章　完成一次接续](volumes/12-no-return-address/ch114.md) | 9,697 | 初稿完成 |
-| 115 | [第一百一十五章　没有收到的部分](volumes/12-no-return-address/ch115.md) | 6,961 | 初稿完成 |
-| 116 | [第一百一十六章　折返的末端](volumes/12-no-return-address/ch116.md) | 4,757 | 初稿完成 |
+| 114 | [第一百一十四章　完成一次接续](volumes/12-no-return-address/ch114.md) | 9,695 | 初稿完成 |
+| 115 | [第一百一十五章　没有收到的部分](volumes/12-no-return-address/ch115.md) | 6,963 | 初稿完成 |
+| 116 | [第一百一十六章　折返的末端](volumes/12-no-return-address/ch116.md) | 4,759 | 初稿完成 |
 | 117 | [第一百一十七章　新的请求](volumes/12-no-return-address/ch117.md) | 9,125 | 初稿完成 |
 | 118 | [第一百一十八章　不必同时发生](volumes/12-no-return-address/ch118.md) | 7,372 | 初稿完成 |
 | 119 | [第一百一十九章　离开的制造](volumes/12-no-return-address/ch119.md) | 8,440 | 初稿完成 |

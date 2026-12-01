@@ -3,23 +3,15 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 110,
-  "finished_chapters": 109,
-  "hanzi_all_written_prose": 919070,
-  "hanzi_in_finished_chapters": 915676,
-  "remaining_hanzi_at_least": 84325,
+  "draft_files": 118,
+  "finished_chapters": 117,
+  "hanzi_all_written_prose": 989766,
+  "hanzi_in_finished_chapters": 987892,
+  "remaining_hanzi_at_least": 12109,
   "missing_finished_chapters": [
-    31,
-    32,
     33,
     34,
-    35,
-    72,
-    74,
-    75,
-    76,
-    77,
-    78
+    77
   ],
   "duplicate_chapter_numbers": [],
   "repeated_long_paragraph_locations": [],
@@ -267,6 +259,30 @@
       "draft_finished": true
     },
     {
+      "chapter": 31,
+      "title": "第031章　断口以下",
+      "path": "volumes/04-after-disconnection/ch031.md",
+      "hanzi": 8432,
+      "sha256": "b7f8ea0ed055eb42cec3110a2681c73351ebf2a9599c0f509683276a32b95982",
+      "draft_finished": true
+    },
+    {
+      "chapter": 32,
+      "title": "第032章　离轴",
+      "path": "volumes/04-after-disconnection/ch032.md",
+      "hanzi": 8737,
+      "sha256": "e0e7f439a31bf7c20f1a3f8073d1f7648ccf4d264cca4bd65a85fbe8babb021c",
+      "draft_finished": true
+    },
+    {
+      "chapter": 35,
+      "title": "第三十五章　偏移之后",
+      "path": "volumes/04-after-disconnection/ch035.md",
+      "hanzi": 8280,
+      "sha256": "971555a7cd09df7af11c334a9b8b37e6a054afc2d1aada01d945f20d32f04493",
+      "draft_finished": true
+    },
+    {
       "chapter": 36,
       "title": "第三十六章　另一条接续",
       "path": "volumes/04-after-disconnection/ch036.md",
@@ -310,16 +326,16 @@
       "chapter": 41,
       "title": "第四十一章　切削面以下",
       "path": "volumes/05-no-returnees/ch041.md",
-      "hanzi": 9055,
-      "sha256": "a8908f05379fcb9177a5d8eb51399fa8ea4dcda2ee1e0ef68317bccd18648f06",
+      "hanzi": 9260,
+      "sha256": "8d3f9c894e68b78217253deb88f01677a9c968eccc4947d8fed08ed1d0394201",
       "draft_finished": true
     },
     {
       "chapter": 42,
       "title": "第四十二章　三份余量",
       "path": "volumes/05-no-returnees/ch042.md",
-      "hanzi": 8987,
-      "sha256": "891effeac3c7e977adc7c640af5c96fa893e8fc548ca6a5d6cae26d71fcdd1f7",
+      "hanzi": 8988,
+      "sha256": "8cc16aaaf7acd59116b45d57760f473d50aef859d04e96e8466acd2a9e271bc7",
       "draft_finished": true
     },
     {
@@ -555,6 +571,14 @@
       "draft_finished": true
     },
     {
+      "chapter": 72,
+      "title": "第七十二章　共同运行",
+      "path": "volumes/08-new-bodies/ch072.md",
+      "hanzi": 9687,
+      "sha256": "fea3a170488753a20a1addf8d11693ccdf510c02e1e27befe26c1d19719e2b6d",
+      "draft_finished": true
+    },
+    {
       "chapter": 73,
       "title": "第七十三章 不同的同时",
       "path": "volumes/08-new-bodies/ch073.md",
@@ -566,16 +590,48 @@
       "chapter": 74,
       "title": "第七十四章 经过自己的身体",
       "path": "volumes/08-new-bodies/ch074.md",
-      "hanzi": 3394,
-      "sha256": "3d152b3d56b60e7b67f3d61e29c4d8e85329099652f4645856b8fbb73075c328",
+      "hanzi": 9248,
+      "sha256": "26c23763185968e96416bb72fcbd8639367a3c793d827a75e783944d6bf47aea",
+      "draft_finished": true
+    },
+    {
+      "chapter": 75,
+      "title": "第七十五章 另一处继续的晶层",
+      "path": "volumes/08-new-bodies/ch075.md",
+      "hanzi": 8990,
+      "sha256": "9268604d7bd7a6debbccc851bcca508fc2f8219f51d74cd1183fc8e4fadd1c5f",
+      "draft_finished": true
+    },
+    {
+      "chapter": 76,
+      "title": "第七十六章 两份有效的历史",
+      "path": "volumes/08-new-bodies/ch076.md",
+      "hanzi": 8901,
+      "sha256": "f0ad7be706311834e99d3f6634e343eeea642c563ef9873b0e648269a3af9905",
+      "draft_finished": true
+    },
+    {
+      "chapter": 77,
+      "title": "第七十七章 三种继续",
+      "path": "volumes/08-new-bodies/ch077.md",
+      "hanzi": 1874,
+      "sha256": "0cbc7e3c1cefd7f86b8e302caab99dd34f8e558a2f14bc2e96d1f3c97be4c049",
       "draft_finished": false
+    },
+    {
+      "chapter": 78,
+      "title": "第七十八章　未发生的强制",
+      "path": "volumes/08-new-bodies/ch078.md",
+      "hanzi": 9736,
+      "sha256": "5dd8d854a10c80289e737ce6db559cccc88607e4dcc211a21154a0cdf831a278",
+      "draft_finished": true
     },
     {
       "chapter": 79,
       "title": "第七十九章　更大的散热面",
       "path": "volumes/08-new-bodies/ch079.md",
-      "hanzi": 10328,
-      "sha256": "a534afd9ff265a7a8975ef404aca2dc824c1b6dba789360f1ebcac874e53fbc9",
+      "hanzi": 10325,
+      "sha256": "7d3a6a96287b4598cd35a51811d9fa92ab780f483426268bbdd99e43788803b8",
       "draft_finished": true
     },
     {
@@ -854,24 +910,24 @@
       "chapter": 114,
       "title": "第一百一十四章　完成一次接续",
       "path": "volumes/12-no-return-address/ch114.md",
-      "hanzi": 9697,
-      "sha256": "771debfcf3de5b5ab8659c5447066b6bcada0d39784616a544dbd4030abc0382",
+      "hanzi": 9695,
+      "sha256": "b07fa2ae480e79bfb4360366f344eabd32a00e15d6f05b7cbf5e97ae7054e253",
       "draft_finished": true
     },
     {
       "chapter": 115,
       "title": "第一百一十五章　没有收到的部分",
       "path": "volumes/12-no-return-address/ch115.md",
-      "hanzi": 6961,
-      "sha256": "98c13fb4ecd3f79d703950fc8beef9612c8af5ded52bffc7815294b5b20657d3",
+      "hanzi": 6963,
+      "sha256": "53eef48f5be50b6c47a90b0e02106d294ceaeab87e1c52cbc5b8aa9ad4d955a3",
       "draft_finished": true
     },
     {
       "chapter": 116,
       "title": "第一百一十六章　折返的末端",
       "path": "volumes/12-no-return-address/ch116.md",
-      "hanzi": 4757,
-      "sha256": "2c311dd33d38046eb694e03cce2afede72f7c11e7b7d82c45295ee05cac2e25f",
+      "hanzi": 4759,
+      "sha256": "82def0f9034309eda6cb57ca1f5a440a2ac020f7d18ed9f40f9d44f4faae607e",
       "draft_finished": true
     },
     {
@@ -895,7 +951,7 @@
       "title": "第一百一十九章　离开的制造",
       "path": "volumes/12-no-return-address/ch119.md",
       "hanzi": 8440,
-      "sha256": "fe866535cdd2fff04034a887c1e1f11b61996fc07df01fa3c6d40664f13c20b9",
+      "sha256": "7e552ccc1b78b4d79fd74fadba62d4d2b6636efa440c6c1a76a7e8e3a915997f",
       "draft_finished": true
     },
     {
