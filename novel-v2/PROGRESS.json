@@ -1,18 +1,14 @@
 {
-  "status": "正式重写中，未完稿",
+  "status": "全书完整初稿；达到章节与篇幅门槛，仍须文学审校",
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 118,
-  "finished_chapters": 117,
-  "hanzi_all_written_prose": 989766,
-  "hanzi_in_finished_chapters": 987892,
-  "remaining_hanzi_at_least": 12109,
-  "missing_finished_chapters": [
-    33,
-    34,
-    77
-  ],
+  "draft_files": 120,
+  "finished_chapters": 120,
+  "hanzi_all_written_prose": 1013285,
+  "hanzi_in_finished_chapters": 1013285,
+  "remaining_hanzi_at_least": 0,
+  "missing_finished_chapters": [],
   "duplicate_chapter_numbers": [],
   "repeated_long_paragraph_locations": [],
   "forbidden_term_locations": [],
@@ -272,6 +268,22 @@
       "path": "volumes/04-after-disconnection/ch032.md",
       "hanzi": 8737,
       "sha256": "e0e7f439a31bf7c20f1a3f8073d1f7648ccf4d264cca4bd65a85fbe8babb021c",
+      "draft_finished": true
+    },
+    {
+      "chapter": 33,
+      "title": "第三十三章　搜索的范围",
+      "path": "volumes/04-after-disconnection/ch033.md",
+      "hanzi": 8065,
+      "sha256": "5b35866128658ea9b157a653e94886fd4878b142a50d1777eebe2e16c068a3d5",
+      "draft_finished": true
+    },
+    {
+      "chapter": 34,
+      "title": "第034章　借来的冷端",
+      "path": "volumes/04-after-disconnection/ch034.md",
+      "hanzi": 8653,
+      "sha256": "d87a954d270153007b4445d097fb94fa1d9abaecfbfb4789d1d38819879bacc1",
       "draft_finished": true
     },
     {
@@ -582,16 +594,16 @@
       "chapter": 73,
       "title": "第七十三章 不同的同时",
       "path": "volumes/08-new-bodies/ch073.md",
-      "hanzi": 9979,
-      "sha256": "72095d235fb135f2f2468d9d9cb41534991e094a8a900006d45e26cc9dfef3b4",
+      "hanzi": 9992,
+      "sha256": "c1abf812314321105cbaf0c913bd3c8ef12952791dc196cfc514d277444934da",
       "draft_finished": true
     },
     {
       "chapter": 74,
       "title": "第七十四章 经过自己的身体",
       "path": "volumes/08-new-bodies/ch074.md",
-      "hanzi": 9248,
-      "sha256": "26c23763185968e96416bb72fcbd8639367a3c793d827a75e783944d6bf47aea",
+      "hanzi": 9252,
+      "sha256": "b7b91a0806caae32afab26ad087ca6e67fb31de47eff76a6421293f47114b7ff",
       "draft_finished": true
     },
     {
@@ -614,9 +626,9 @@
       "chapter": 77,
       "title": "第七十七章 三种继续",
       "path": "volumes/08-new-bodies/ch077.md",
-      "hanzi": 1874,
-      "sha256": "0cbc7e3c1cefd7f86b8e302caab99dd34f8e558a2f14bc2e96d1f3c97be4c049",
-      "draft_finished": false
+      "hanzi": 8700,
+      "sha256": "4a485a087a8e445d22d747ba5b9e18f227ac9c0562320d164b5b8d6c9a7c850a",
+      "draft_finished": true
     },
     {
       "chapter": 78,
@@ -926,8 +938,8 @@
       "chapter": 116,
       "title": "第一百一十六章　折返的末端",
       "path": "volumes/12-no-return-address/ch116.md",
-      "hanzi": 4759,
-      "sha256": "82def0f9034309eda6cb57ca1f5a440a2ac020f7d18ed9f40f9d44f4faae607e",
+      "hanzi": 4741,
+      "sha256": "72502217fa379d785ffcfba8a53c8a2e7c628613576e0240eeb001a4021bbdaf",
       "draft_finished": true
     },
     {
@@ -958,8 +970,8 @@
       "chapter": 120,
       "title": "第一百二十章　没有总返回地址",
       "path": "volumes/12-no-return-address/ch120.md",
-      "hanzi": 7798,
-      "sha256": "daf5eadb9ae317b29c5c00324085df24c555fc1c55d28ddd87387074b41a02d3",
+      "hanzi": 7774,
+      "sha256": "cf643e3cba25d16cebcf41ef1bbcc256bb4a22bac4e3d2152dd25b3d46cb8e7d",
       "draft_finished": true
     }
   ]

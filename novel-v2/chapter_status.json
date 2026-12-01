@@ -63,9 +63,9 @@
     "body_han": 6963
   },
   "116": {
-    "sha256": "82def0f9034309eda6cb57ca1f5a440a2ac020f7d18ed9f40f9d44f4faae607e",
+    "sha256": "72502217fa379d785ffcfba8a53c8a2e7c628613576e0240eeb001a4021bbdaf",
     "stage": "author_draft_complete",
-    "body_han": 4759
+    "body_han": 4741
   },
   "119": {
     "sha256": "7e552ccc1b78b4d79fd74fadba62d4d2b6636efa440c6c1a76a7e8e3a915997f",
@@ -76,5 +76,10 @@
     "sha256": "971555a7cd09df7af11c334a9b8b37e6a054afc2d1aada01d945f20d32f04493",
     "stage": "author_draft_complete",
     "body_han": 8280
+  },
+  "120": {
+    "sha256": "cf643e3cba25d16cebcf41ef1bbcc256bb4a22bac4e3d2152dd25b3d46cb8e7d",
+    "stage": "author_draft_complete",
+    "body_han": 7774
   }
 }
