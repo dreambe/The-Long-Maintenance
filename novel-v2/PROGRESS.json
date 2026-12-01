@@ -3,13 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 3,
-  "finished_chapters": 0,
-  "hanzi_all_written_prose": 10535,
-  "hanzi_in_finished_chapters": 0,
-  "remaining_hanzi_at_least": 1000001,
+  "draft_files": 6,
+  "finished_chapters": 3,
+  "hanzi_all_written_prose": 46897,
+  "hanzi_in_finished_chapters": 27819,
+  "remaining_hanzi_at_least": 972182,
   "missing_finished_chapters": [
-    1,
     2,
     3,
     4,
@@ -49,7 +48,6 @@
     38,
     39,
     40,
-    41,
     42,
     43,
     44,
@@ -89,7 +87,6 @@
     78,
     79,
     80,
-    81,
     82,
     83,
     84,
@@ -138,24 +135,48 @@
       "chapter": 1,
       "title": "第一章　余量",
       "path": "volumes/01-remainder/ch001.md",
-      "hanzi": 3259,
-      "sha256": "6b977aa564352bcbf3913e0dce00b744ceab3254ba30b92bba73d6239c578f63",
+      "hanzi": 9472,
+      "sha256": "d52edb02912128e9e989a6fc9f75b3de25c10c0d9e0878e7c2dede24a04cc1ff",
+      "draft_finished": true
+    },
+    {
+      "chapter": 2,
+      "title": "第二章　倾角",
+      "path": "volumes/01-remainder/ch002.md",
+      "hanzi": 6723,
+      "sha256": "b24575bce2fecd004384702b1951d780c99d6f6199378b02a4feeb793a8aeb80",
       "draft_finished": false
     },
     {
       "chapter": 41,
       "title": "第四十一章　切削面以下",
       "path": "volumes/05-no-returnees/ch041.md",
-      "hanzi": 3732,
-      "sha256": "d1f107689b68f91fd740232685bcd6d33cdb213ce37682a3939172db5429fc5c",
+      "hanzi": 9055,
+      "sha256": "a8908f05379fcb9177a5d8eb51399fa8ea4dcda2ee1e0ef68317bccd18648f06",
+      "draft_finished": true
+    },
+    {
+      "chapter": 42,
+      "title": "第四十二章　三份余量",
+      "path": "volumes/05-no-returnees/ch042.md",
+      "hanzi": 5888,
+      "sha256": "deeaca09e00917d0a6de42e3e4fdb56b9f00b16a1009472b1cfd20f0199b77b5",
       "draft_finished": false
     },
     {
       "chapter": 81,
       "title": "第八十一章　未编号的偏移",
       "path": "volumes/09-first-messages/ch081.md",
-      "hanzi": 3544,
-      "sha256": "612e7e6750038033f0584d60654c6cf7beb76a779bc5fc3588365707149c6329",
+      "hanzi": 9292,
+      "sha256": "8508194ec1870e1b643efc9b52f2b9e57f83e0a105a1a27e323ddecae53078f5",
+      "draft_finished": true
+    },
+    {
+      "chapter": 82,
+      "title": "第八十二章　足够慢的来物",
+      "path": "volumes/09-first-messages/ch082.md",
+      "hanzi": 6467,
+      "sha256": "1167a03b830be92faf9c3dbf3cf08b02171e331f939cb7946e44c6fad5792184",
       "draft_finished": false
     }
   ]

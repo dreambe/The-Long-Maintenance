@@ -41,7 +41,7 @@ def chapter_html(text):
     blocks = []
     for block in re.split(r"\n\s*\n", text):
         lines = block.splitlines()
-        if re.fullmatch(r"[\s*_-]{3,}", block):
+        if re.fullmatch(r"(?:[\s*_-]{3,}|\s*＊\s*)", block):
             blocks.append('<hr class="scene"/>')
         elif len(lines) == 1 and re.match(r"^#{1,6}\s", lines[0]):
             level = min(len(lines[0]) - len(lines[0].lstrip("#")), 3)

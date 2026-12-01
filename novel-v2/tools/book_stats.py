@@ -30,10 +30,17 @@ def collect():
         digest = hashlib.sha256(text.encode()).hexdigest()
         title = next((line[2:].strip() for line in text.splitlines()
                       if line.startswith("# ")), path.stem)
+        receipt_path = path.parent / "AUTHOR_STATUS.json"
+        receipts = json.loads(receipt_path.read_text()) if receipt_path.exists() else {}
+        receipt = receipts.get(f"{number:03d}", {})
+        author_finished = (receipt.get("status") == "draft_complete"
+                           and receipt.get("sha256") == digest
+                           and receipt.get("body_han") == hanzi(body)
+                           and hanzi(body) >= 9000 and "人类" not in body)
         item = {"chapter":number, "title":title,
                 "path":str(path.relative_to(ROOT)), "hanzi":hanzi(body),
                 "sha256":digest,
-                "draft_finished":approved.get(f"{number:03d}",{}).get("sha256")==digest}
+                "draft_finished":(approved.get(f"{number:03d}",{}).get("sha256")==digest or author_finished)}
         chapters.append(item)
         numbers.append(number)
         if "人类" in body:
@@ -70,11 +77,12 @@ def markdown(result):
            f"- 完成章节正文：{result['hanzi_in_finished_chapters']:,} 纯汉字。",
            f"- 连同写作中的章节，已落盘正文：{result['hanzi_all_written_prose']:,} 纯汉字。",
            f"- 全书最低门槛：{TARGET:,} 纯汉字。","",
-           "完成状态绑定文件摘要；修改后需重新核定。初稿完成不等于出版级逐句编辑。","",
+           "完成状态来自作者完成回执并核对文件摘要及实际字数；修改后需重新核定。初稿完成不等于出版级逐句编辑。","",
            "| 章 | 标题 | 纯汉字 | 状态 |","| --- | --- | ---: | --- |"]
     for c in result["chapters"]:
         label="初稿完成" if c["draft_finished"] else "写作中"
-        lines.append(f"| {c['chapter']:03d} | [{c['title']}]({c['path']}) | {c['hanzi']:,} | {label} |")
+        title_cell = f"[{c['title']}]({c['path']})" if c["draft_finished"] else c["title"]
+        lines.append(f"| {c['chapter']:03d} | {title_cell} | {c['hanzi']:,} | {label} |")
     lines+=["","## 核对边界","",
             "仅技术核对章节编号、正文汉字、完全相同的长段落、指定禁词与阅读版结构；不声称自动验证文学质量。",""]
     return "\n".join(lines)
