@@ -3,14 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 32,
-  "finished_chapters": 30,
-  "hanzi_all_written_prose": 241466,
-  "hanzi_in_finished_chapters": 230134,
-  "remaining_hanzi_at_least": 769867,
+  "draft_files": 39,
+  "finished_chapters": 37,
+  "hanzi_all_written_prose": 301911,
+  "hanzi_in_finished_chapters": 290739,
+  "remaining_hanzi_at_least": 709262,
   "missing_finished_chapters": [
-    11,
-    12,
     13,
     14,
     15,
@@ -39,8 +37,6 @@
     38,
     39,
     40,
-    50,
-    51,
     52,
     53,
     54,
@@ -70,8 +66,6 @@
     78,
     79,
     80,
-    90,
-    91,
     92,
     93,
     94,
@@ -91,7 +85,6 @@
     108,
     109,
     110,
-    113,
     114,
     115,
     116,
@@ -189,8 +182,24 @@
       "chapter": 11,
       "title": "第011章　工人",
       "path": "volumes/02-second-hands/ch011.md",
-      "hanzi": 4423,
-      "sha256": "56139be29aff5dcb80d49d3f14b531349426b83b3e693124ec58b6d4eabc1f67",
+      "hanzi": 8712,
+      "sha256": "913b067acee8edc9dfa8760a9b130584a33e571e3dfc75d339e6cf10d2cecf6b",
+      "draft_finished": true
+    },
+    {
+      "chapter": 12,
+      "title": "第012章　接口",
+      "path": "volumes/02-second-hands/ch012.md",
+      "hanzi": 8434,
+      "sha256": "f5c0600c63d2568cd9bd2e6ff84e09c53be443e8bc377a8a211a806c0dc334d8",
+      "draft_finished": true
+    },
+    {
+      "chapter": 13,
+      "title": "第013章　完整的一次",
+      "path": "volumes/02-second-hands/ch013.md",
+      "hanzi": 4453,
+      "sha256": "9a65c9bf4ab7b1a92ca64387b25933e52ff4abbd1c85aafc32e4a243fa39d9f8",
       "draft_finished": false
     },
     {
@@ -269,8 +278,24 @@
       "chapter": 50,
       "title": "第五十章　多个返回地址",
       "path": "volumes/05-no-returnees/ch050.md",
-      "hanzi": 6909,
-      "sha256": "6067957685ae87a904279fa18946db074c3b7d8554a9bf84f41de9b3c670d128",
+      "hanzi": 8194,
+      "sha256": "424e22f7b447de605bfdc16a135a19707c0c04af0634bbb3db78c99fab5b72d4",
+      "draft_finished": true
+    },
+    {
+      "chapter": 51,
+      "title": "第五十一章　给真空的材料",
+      "path": "volumes/06-strata-and-orbits/ch051.md",
+      "hanzi": 6995,
+      "sha256": "8ccf79b13a843a662c81f5cb914fa7208751ad2c457a3c44e83da741e5c9b1e2",
+      "draft_finished": true
+    },
+    {
+      "chapter": 52,
+      "title": "第五十二章　向上增加的流量",
+      "path": "volumes/06-strata-and-orbits/ch052.md",
+      "hanzi": 6719,
+      "sha256": "2b61a083707ac10a025f7cc110a0d4c57c2b111548866c8f5edf54153747d776",
       "draft_finished": false
     },
     {
@@ -317,8 +342,8 @@
       "chapter": 86,
       "title": "第八十六章　给未到者的位置",
       "path": "volumes/09-first-messages/ch086.md",
-      "hanzi": 8153,
-      "sha256": "bf98df6679f4dc4531670a0d9369939cdf6f9b6d893889527a72ca6aad84b8de",
+      "hanzi": 8862,
+      "sha256": "4234fff5fa44ab621472a1e3873d6cb0133a0b4db189c76e62dbe0d45de8e81d",
       "draft_finished": true
     },
     {
@@ -346,6 +371,22 @@
       "draft_finished": true
     },
     {
+      "chapter": 90,
+      "title": "第九十章 边界之外的承诺",
+      "path": "volumes/09-first-messages/ch090.md",
+      "hanzi": 9786,
+      "sha256": "c75cc87c2c9d13d2ec44ab3b96b635e0b02c2fe3af02b1e15d8c095fdd81cc55",
+      "draft_finished": true
+    },
+    {
+      "chapter": 91,
+      "title": "第九十一章 后来的签名",
+      "path": "volumes/10-arrivals/ch091.md",
+      "hanzi": 8903,
+      "sha256": "ac561bdbff471a90809754a811bcd177e198dc7110cfc3db1a38571c2bb61030",
+      "draft_finished": true
+    },
+    {
       "chapter": 111,
       "title": "第一百一十一章　被取消的旧路线",
       "path": "volumes/12-no-return-address/ch111.md",
@@ -359,6 +400,14 @@
       "path": "volumes/12-no-return-address/ch112.md",
       "hanzi": 8913,
       "sha256": "bbd0b272ddd44e54c01832a59cd6f23d6ab6efd9ba22f795fdfd6e6154cd4fd7",
+      "draft_finished": true
+    },
+    {
+      "chapter": 113,
+      "title": "第一百一十三章　这一层的后面",
+      "path": "volumes/12-no-return-address/ch113.md",
+      "hanzi": 8872,
+      "sha256": "93eeb035fe8b37aa2fd1f39a6713473bd549f02afbc4232a6bc5b3621651ff95",
       "draft_finished": true
     }
   ]
