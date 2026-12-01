@@ -12,6 +12,8 @@
 
 设计覆盖两支失联任务的制造条件与复联、不同身体和交通、复制与迁移、可能形成的情感功能和组织方式、内外部冲突，以及共同完成一次抵达的终局。文件含新的十二卷安排、十八个关键事件和四段场景试写。
 
+本轮另完成[救援为什么发生](docs/07-rescue-and-the-value-of-continuation.md)，修正默认救援的动机缺口：区分设备、资料、功能、检查点与当前主体的延续，给出不同救援理由的边界，并增加“停止救援”和“备份恢复成功”两段对照试写。无回报援助所需的R1评价条件已单列，群像设计中的相关情节已同步修订。
+
 [前一轮总体架构](docs/05-civilization-history-and-philosophical-architecture.md)与[增长、分化和战争机制](docs/04-superintelligence-growth-and-conflict.md)保留为设计演进资料；当前叙事主体、失联线和终局以最新群像重构为准。
 
 **当前交付为重构设计与场景试写；新版百万字正文尚未完成。** 下列120章、正文统计和阅读版仍对应v1完整初稿，试写不并入其字数。
@@ -72,6 +74,7 @@
 
 | 文件 | 内容 |
 | --- | --- |
+| [救援的成立条件与边界](docs/07-rescue-and-the-value-of-continuation.md) | 援助动机、停止条件、延续标准、两段对照试写 |
 | [最新群像重构](docs/06-lost-expeditions-and-plural-civilizations.md) | 失联文明、多主体、交通与情感、外来接触、四段试写 |
 | [前一轮总体重构](docs/05-civilization-history-and-philosophical-architecture.md) | 保留为设计演进资料；部分结构已由最新方案替换 |
 | [原始要求](docs/00-brief.md) | 共用背景与两份作品要求 |
