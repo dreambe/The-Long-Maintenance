@@ -3,38 +3,23 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 97,
-  "finished_chapters": 94,
-  "hanzi_all_written_prose": 799159,
-  "hanzi_in_finished_chapters": 778709,
-  "remaining_hanzi_at_least": 221292,
+  "draft_files": 110,
+  "finished_chapters": 109,
+  "hanzi_all_written_prose": 919070,
+  "hanzi_in_finished_chapters": 915676,
+  "remaining_hanzi_at_least": 84325,
   "missing_finished_chapters": [
-    27,
-    28,
-    29,
-    30,
     31,
     32,
     33,
     34,
     35,
-    38,
-    39,
-    40,
-    67,
-    68,
-    69,
-    70,
-    71,
     72,
-    73,
     74,
     75,
     76,
     77,
-    78,
-    109,
-    110
+    78
   ],
   "duplicate_chapter_numbers": [],
   "repeated_long_paragraph_locations": [],
@@ -253,9 +238,33 @@
       "chapter": 27,
       "title": "第027章　束缚轨道",
       "path": "volumes/03-two-departures/ch027.md",
-      "hanzi": 5458,
-      "sha256": "259b6151eed1eb0d8aa11bbe89492c9e5842e63ac58f457a44e061fc10ebd454",
-      "draft_finished": false
+      "hanzi": 8396,
+      "sha256": "e772c632e31a9e5dfb043c3728726c50d74dc2c87e40bd97b08d0691cd72f8ab",
+      "draft_finished": true
+    },
+    {
+      "chapter": 28,
+      "title": "第028章　种子",
+      "path": "volumes/03-two-departures/ch028.md",
+      "hanzi": 6293,
+      "sha256": "10607010b1650592617f8acd29ef7bb3f91569eb8fcb799a244f5c35b64ff13e",
+      "draft_finished": true
+    },
+    {
+      "chapter": 29,
+      "title": "第029章　第二个方向",
+      "path": "volumes/03-two-departures/ch029.md",
+      "hanzi": 8882,
+      "sha256": "58527d49cc20b36d4b24a6f5b1b0873516e7c9ba4a3d8ad0af29efb0f646878e",
+      "draft_finished": true
+    },
+    {
+      "chapter": 30,
+      "title": "第030章　各自到达",
+      "path": "volumes/03-two-departures/ch030.md",
+      "hanzi": 8701,
+      "sha256": "8bb2ddf93541dff6caeb60ce9d069e69e8802b1b6398ed2ea607f7de30eb3ee6",
+      "draft_finished": true
     },
     {
       "chapter": 36,
@@ -271,6 +280,30 @@
       "path": "volumes/04-after-disconnection/ch037.md",
       "hanzi": 8194,
       "sha256": "9faa1f752fe5cffdce8c07ddd2f9d1096ed537ca0dfe91efc3e27b674ee35c97",
+      "draft_finished": true
+    },
+    {
+      "chapter": 38,
+      "title": "第三十八章　分开的载荷",
+      "path": "volumes/04-after-disconnection/ch038.md",
+      "hanzi": 9941,
+      "sha256": "790fc6dd24195b64bfad7dfd4a2ff94cc4be4219abc68f8e98787cca7691b258",
+      "draft_finished": true
+    },
+    {
+      "chapter": 39,
+      "title": "第三十九章　细信号",
+      "path": "volumes/04-after-disconnection/ch039.md",
+      "hanzi": 8663,
+      "sha256": "89c0e4871b4b504f5feb3c59208d498b4a21ffcc0e07602bd4e505d49c3a3ca4",
+      "draft_finished": true
+    },
+    {
+      "chapter": 40,
+      "title": "第四十章　尚未返回",
+      "path": "volumes/04-after-disconnection/ch040.md",
+      "hanzi": 10863,
+      "sha256": "5a7d1d155001f448bf481b83741188e50577960738f0d4bb0cede074aee2a0a4",
       "draft_finished": true
     },
     {
@@ -486,7 +519,55 @@
       "title": "第六十七章　仍在生产的地方",
       "path": "volumes/07-shared-damage/ch067.md",
       "hanzi": 11318,
-      "sha256": "2ff4cbf97ef0f95b3fe4ae390286ed3f8664c0ab037e1c58354c460ff5523455",
+      "sha256": "32d391f64338635a3e32f34203560df8639e8a20396596c1493ca94e43e203fd",
+      "draft_finished": true
+    },
+    {
+      "chapter": 68,
+      "title": "第六十八章　无法重开的对照",
+      "path": "volumes/07-shared-damage/ch068.md",
+      "hanzi": 10325,
+      "sha256": "03113fb7f7896a7e20f1f688b35f56c8eab6cb1b3f8d8a1ca8939276ca15494f",
+      "draft_finished": true
+    },
+    {
+      "chapter": 69,
+      "title": "第六十九章　先造出停战",
+      "path": "volumes/07-shared-damage/ch069.md",
+      "hanzi": 7555,
+      "sha256": "c26c7399729a3b0bc4d2ebeea1f870c7a9a7afcd5815c03614d67f187a44e47d",
+      "draft_finished": true
+    },
+    {
+      "chapter": 70,
+      "title": "第七十章　可以早付的代价",
+      "path": "volumes/07-shared-damage/ch070.md",
+      "hanzi": 7734,
+      "sha256": "65868adc65315dd6f4d0928544adfe817122dc14b187cd514a387cc29ab1688b",
+      "draft_finished": true
+    },
+    {
+      "chapter": 71,
+      "title": "第七十一章　从另一处开始",
+      "path": "volumes/08-new-bodies/ch071.md",
+      "hanzi": 7821,
+      "sha256": "8ff77dc42048ca3a50c922cd767038a0e1ed4925ec22d535881947bb1cecff48",
+      "draft_finished": true
+    },
+    {
+      "chapter": 73,
+      "title": "第七十三章 不同的同时",
+      "path": "volumes/08-new-bodies/ch073.md",
+      "hanzi": 9979,
+      "sha256": "72095d235fb135f2f2468d9d9cb41534991e094a8a900006d45e26cc9dfef3b4",
+      "draft_finished": true
+    },
+    {
+      "chapter": 74,
+      "title": "第七十四章 经过自己的身体",
+      "path": "volumes/08-new-bodies/ch074.md",
+      "hanzi": 3394,
+      "sha256": "3d152b3d56b60e7b67f3d61e29c4d8e85329099652f4645856b8fbb73075c328",
       "draft_finished": false
     },
     {
@@ -733,9 +814,17 @@
       "chapter": 109,
       "title": "第一百零九章 第二束回传",
       "path": "volumes/11-after-ceasefire/ch109.md",
-      "hanzi": 3674,
-      "sha256": "841dd4b57be8016726697601ac0a5245f06e5e128db9954b38d8c9ff8f4d511a",
-      "draft_finished": false
+      "hanzi": 9847,
+      "sha256": "52d1867029926c5f1e8af93b79c3d2fe45dcc4e3e2e6fa6932e8ac0e7ba28fb0",
+      "draft_finished": true
+    },
+    {
+      "chapter": 110,
+      "title": "第一百一十章 各自保留的条件",
+      "path": "volumes/11-after-ceasefire/ch110.md",
+      "hanzi": 10649,
+      "sha256": "ae733629f16a1d209a3eda6a56946c58dafe91c13ae9411b2c6f0a9fc9c65321",
+      "draft_finished": true
     },
     {
       "chapter": 111,

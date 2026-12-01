@@ -4,9 +4,9 @@
 
 **状态：正式重写中，未完稿。**
 
-- 初稿完成章节：94 / 120。
-- 完成章节正文：778,709 纯汉字。
-- 连同写作中的章节，已落盘正文：799,159 纯汉字。
+- 初稿完成章节：109 / 120。
+- 完成章节正文：915,676 纯汉字。
+- 连同写作中的章节，已落盘正文：919,070 纯汉字。
 - 全书最低门槛：1,000,001 纯汉字。
 
 完成状态来自作者完成回执并核对文件摘要及实际字数；修改后需重新核定。初稿完成不等于出版级逐句编辑。
@@ -39,9 +39,15 @@
 | 024 | [第024章　相同的断面](volumes/03-two-departures/ch024.md) | 10,781 | 初稿完成 |
 | 025 | [第025章　留下来的线](volumes/03-two-departures/ch025.md) | 8,387 | 初稿完成 |
 | 026 | [第026章　往下](volumes/03-two-departures/ch026.md) | 9,486 | 初稿完成 |
-| 027 | 第027章　束缚轨道 | 5,458 | 写作中 |
+| 027 | [第027章　束缚轨道](volumes/03-two-departures/ch027.md) | 8,396 | 初稿完成 |
+| 028 | [第028章　种子](volumes/03-two-departures/ch028.md) | 6,293 | 初稿完成 |
+| 029 | [第029章　第二个方向](volumes/03-two-departures/ch029.md) | 8,882 | 初稿完成 |
+| 030 | [第030章　各自到达](volumes/03-two-departures/ch030.md) | 8,701 | 初稿完成 |
 | 036 | [第三十六章　另一条接续](volumes/04-after-disconnection/ch036.md) | 8,105 | 初稿完成 |
 | 037 | [第三十七章　没有派出的设备](volumes/04-after-disconnection/ch037.md) | 8,194 | 初稿完成 |
+| 038 | [第三十八章　分开的载荷](volumes/04-after-disconnection/ch038.md) | 9,941 | 初稿完成 |
+| 039 | [第三十九章　细信号](volumes/04-after-disconnection/ch039.md) | 8,663 | 初稿完成 |
+| 040 | [第四十章　尚未返回](volumes/04-after-disconnection/ch040.md) | 10,863 | 初稿完成 |
 | 041 | [第四十一章　切削面以下](volumes/05-no-returnees/ch041.md) | 9,055 | 初稿完成 |
 | 042 | [第四十二章　三份余量](volumes/05-no-returnees/ch042.md) | 8,987 | 初稿完成 |
 | 043 | [第四十三章　另一道孔](volumes/05-no-returnees/ch043.md) | 5,960 | 初稿完成 |
@@ -68,7 +74,13 @@
 | 064 | [第六十四章　等待也会改变](volumes/07-shared-damage/ch064.md) | 8,773 | 初稿完成 |
 | 065 | [第六十五章　可以运行的托管](volumes/07-shared-damage/ch065.md) | 8,610 | 初稿完成 |
 | 066 | [第六十六章　第一项强制动作](volumes/07-shared-damage/ch066.md) | 12,131 | 初稿完成 |
-| 067 | 第六十七章　仍在生产的地方 | 11,318 | 写作中 |
+| 067 | [第六十七章　仍在生产的地方](volumes/07-shared-damage/ch067.md) | 11,318 | 初稿完成 |
+| 068 | [第六十八章　无法重开的对照](volumes/07-shared-damage/ch068.md) | 10,325 | 初稿完成 |
+| 069 | [第六十九章　先造出停战](volumes/07-shared-damage/ch069.md) | 7,555 | 初稿完成 |
+| 070 | [第七十章　可以早付的代价](volumes/07-shared-damage/ch070.md) | 7,734 | 初稿完成 |
+| 071 | [第七十一章　从另一处开始](volumes/08-new-bodies/ch071.md) | 7,821 | 初稿完成 |
+| 073 | [第七十三章 不同的同时](volumes/08-new-bodies/ch073.md) | 9,979 | 初稿完成 |
+| 074 | 第七十四章 经过自己的身体 | 3,394 | 写作中 |
 | 079 | [第七十九章　更大的散热面](volumes/08-new-bodies/ch079.md) | 10,328 | 初稿完成 |
 | 080 | [第八十章　无须一个答案](volumes/08-new-bodies/ch080.md) | 11,156 | 初稿完成 |
 | 081 | [第八十一章　未编号的偏移](volumes/09-first-messages/ch081.md) | 9,292 | 初稿完成 |
@@ -99,7 +111,8 @@
 | 106 | [第一百零六章 被拒绝的新增](volumes/11-after-ceasefire/ch106.md) | 8,375 | 初稿完成 |
 | 107 | [第一百零七章 捕获链](volumes/11-after-ceasefire/ch107.md) | 9,411 | 初稿完成 |
 | 108 | [第一百零八章 新的续弧](volumes/11-after-ceasefire/ch108.md) | 9,373 | 初稿完成 |
-| 109 | 第一百零九章 第二束回传 | 3,674 | 写作中 |
+| 109 | [第一百零九章 第二束回传](volumes/11-after-ceasefire/ch109.md) | 9,847 | 初稿完成 |
+| 110 | [第一百一十章 各自保留的条件](volumes/11-after-ceasefire/ch110.md) | 10,649 | 初稿完成 |
 | 111 | [第一百一十一章　被取消的旧路线](volumes/12-no-return-address/ch111.md) | 10,247 | 初稿完成 |
 | 112 | [第一百一十二章　光离开以后](volumes/12-no-return-address/ch112.md) | 8,902 | 初稿完成 |
 | 113 | [第一百一十三章　这一层的后面](volumes/12-no-return-address/ch113.md) | 8,847 | 初稿完成 |
