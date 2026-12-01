@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "edition": "v3",
+  "status": "complete_design_and_three_rewritten_chapters",
+  "outline_chapters": 120,
+  "written_chapters": {
+    "001": 5424,
+    "017": 6541,
+    "067": 8261
+  },
+  "body_han": 20226,
+  "planned_body_han": 1105000,
+  "complete_v3_novel": false,
+  "retained_v2_body_han": 1013285,
+  "count_rule": "Only chapter body Han U+3400-4DBF/U+4E00-9FFF; headings excluded; author notes and outline excluded.",
+  "local_checks": {
+    "outline_ids_001_to_120": true,
+    "body_forbidden_tokens_absent": true,
+    "no_exact_repeated_paragraphs_of_80_nonspace_characters_within_samples": true
+  },
+  "file_paths_relative_to": "repository root",
+  "files": {
+    "novel-v3/README.md": {
+      "bytes": 5235,
+      "sha256": "cda6aba3608c94f29e0189b03fde07544929d556cad1c5f1b4ae2790dffe0ce9"
+    },
+    "novel-v3/DESIGN.md": {
+      "bytes": 15409,
+      "sha256": "1570a7820b671a20f25d11928b69141059a5939403b862984ce20bc3b3b7b1e9"
+    },
+    "novel-v3/OUTLINE.md": {
+      "bytes": 64855,
+      "sha256": "efaf8c0bbe3141851e0ce4b5b78e7278af262ab62c1224f632eeccfd052b7e3e"
+    },
+    "novel-v3/CHARACTERS.md": {
+      "bytes": 13745,
+      "sha256": "47c765017f6298ddd42c63f037c5758bee5d4a0777d7491fa82803cf82109462"
+    },
+    "novel-v3/SCIENCE-DELTA.md": {
+      "bytes": 21544,
+      "sha256": "c85141fbe37a6e2e0446f3e7d94c5e9a4b53e78af7d28985a0a2130b23d83f6e"
+    },
+    "novel-v3/TRANSIT-NOTES.md": {
+      "bytes": 16001,
+      "sha256": "97887193c2d87063803c4f1378f41a5a7a9b851581f244a2f0f728ede5d8a4d7"
+    },
+    "novel-v3/EDITORIAL-REVIEW.md": {
+      "bytes": 4055,
+      "sha256": "cea8901715e7a3824641548a01200ccdc2095117437fe2d598b98074f89b5025"
+    },
+    "novel-v3/chapters/ch001.md": {
+      "bytes": 17907,
+      "sha256": "4f0c97bfbe2232a3af23163b8f4c2ca1383b41688725e053aded3dcb6121fc9e"
+    },
+    "novel-v3/chapters/ch017.md": {
+      "bytes": 21773,
+      "sha256": "b80cb5f6cfd60f57b8e0d185bc593b8c495ebb08ec6f39d5bf40e9d6ccbbd5c9"
+    },
+    "novel-v3/chapters/ch067.md": {
+      "bytes": 27257,
+      "sha256": "76114a9140b9ccfedbe5602a6c135edd5ec2e96044259f53240a347a49fcb226"
+    },
+    "README.md": {
+      "bytes": 6682,
+      "sha256": "a2f50ee79ab861242ca8258ef8d252ab3cc9f52f50ccf9676ba2caa150b4d645"
+    }
+  }
+}
