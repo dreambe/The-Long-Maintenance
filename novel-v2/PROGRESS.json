@@ -3,15 +3,12 @@
   "counting_rule": "仅新版chNNN.md正文纯汉字，排除标题、注释及全部规划/编辑资料",
   "required_hanzi_at_least": 1000001,
   "planned_chapters": 120,
-  "draft_files": 85,
-  "finished_chapters": 82,
-  "hanzi_all_written_prose": 687833,
-  "hanzi_in_finished_chapters": 667716,
-  "remaining_hanzi_at_least": 332285,
+  "draft_files": 97,
+  "finished_chapters": 94,
+  "hanzi_all_written_prose": 799159,
+  "hanzi_in_finished_chapters": 778709,
+  "remaining_hanzi_at_least": 221292,
   "missing_finished_chapters": [
-    24,
-    25,
-    26,
     27,
     28,
     29,
@@ -21,14 +18,9 @@
     33,
     34,
     35,
-    36,
-    37,
     38,
     39,
     40,
-    64,
-    65,
-    66,
     67,
     68,
     69,
@@ -41,10 +33,6 @@
     76,
     77,
     78,
-    105,
-    106,
-    107,
-    108,
     109,
     110
   ],
@@ -241,9 +229,49 @@
       "chapter": 24,
       "title": "第024章　相同的断面",
       "path": "volumes/03-two-departures/ch024.md",
-      "hanzi": 7405,
-      "sha256": "1714dfa805fb7d4944043944d5be66489e718b5deda00bbad1a40717830f4724",
+      "hanzi": 10781,
+      "sha256": "90c9eb9f5e0625db2e3fff86d1a45f0ee66a5db09b628b170d732f2775d10d3c",
+      "draft_finished": true
+    },
+    {
+      "chapter": 25,
+      "title": "第025章　留下来的线",
+      "path": "volumes/03-two-departures/ch025.md",
+      "hanzi": 8387,
+      "sha256": "609344476a63d78f72263a8f9f8a47bf2c080cca8b0ee677a6fef28be2e86813",
+      "draft_finished": true
+    },
+    {
+      "chapter": 26,
+      "title": "第026章　往下",
+      "path": "volumes/03-two-departures/ch026.md",
+      "hanzi": 9486,
+      "sha256": "7f08aff5d00fa5f8027e58281284262af3b4480da877736d101bcade409e09fa",
+      "draft_finished": true
+    },
+    {
+      "chapter": 27,
+      "title": "第027章　束缚轨道",
+      "path": "volumes/03-two-departures/ch027.md",
+      "hanzi": 5458,
+      "sha256": "259b6151eed1eb0d8aa11bbe89492c9e5842e63ac58f457a44e061fc10ebd454",
       "draft_finished": false
+    },
+    {
+      "chapter": 36,
+      "title": "第三十六章　另一条接续",
+      "path": "volumes/04-after-disconnection/ch036.md",
+      "hanzi": 8105,
+      "sha256": "a1d77b3c32286d10b8eaea05655ce8596951d84a35473374828c5b713aeee14b",
+      "draft_finished": true
+    },
+    {
+      "chapter": 37,
+      "title": "第三十七章　没有派出的设备",
+      "path": "volumes/04-after-disconnection/ch037.md",
+      "hanzi": 8194,
+      "sha256": "9faa1f752fe5cffdce8c07ddd2f9d1096ed537ca0dfe91efc3e27b674ee35c97",
+      "draft_finished": true
     },
     {
       "chapter": 41,
@@ -433,8 +461,32 @@
       "chapter": 64,
       "title": "第六十四章　等待也会改变",
       "path": "volumes/07-shared-damage/ch064.md",
-      "hanzi": 4928,
-      "sha256": "a92b5e515942c56ca6a8d19ba6ba74026f10dd10fbd253cdbb7f7eedcda2edfc",
+      "hanzi": 8773,
+      "sha256": "3a5912f02b836daa26b3623e05570221d9ab39e354ad4e20e0cbf1ee3fc55e54",
+      "draft_finished": true
+    },
+    {
+      "chapter": 65,
+      "title": "第六十五章　可以运行的托管",
+      "path": "volumes/07-shared-damage/ch065.md",
+      "hanzi": 8610,
+      "sha256": "28ef850e8cb0a7abf715d54ac0ead7d943186f38fc58c8cc3c62a45881da03d4",
+      "draft_finished": true
+    },
+    {
+      "chapter": 66,
+      "title": "第六十六章　第一项强制动作",
+      "path": "volumes/07-shared-damage/ch066.md",
+      "hanzi": 12131,
+      "sha256": "8e4d5cf304e91804be072d8476ee81c3a780bae9545b8ddb282d4214439422b3",
+      "draft_finished": true
+    },
+    {
+      "chapter": 67,
+      "title": "第六十七章　仍在生产的地方",
+      "path": "volumes/07-shared-damage/ch067.md",
+      "hanzi": 11318,
+      "sha256": "2ff4cbf97ef0f95b3fe4ae390286ed3f8664c0ab037e1c58354c460ff5523455",
       "draft_finished": false
     },
     {
@@ -649,8 +701,40 @@
       "chapter": 105,
       "title": "第一百零五章 共同的迟到",
       "path": "volumes/11-after-ceasefire/ch105.md",
-      "hanzi": 7784,
-      "sha256": "68bce60587aa377c18c79ea16ffd16935880dab61e1030b0ef43c7b2086d628e",
+      "hanzi": 9367,
+      "sha256": "708629d2fad19fb1b14e35f93975289eeaba0a212d88fc71789461b87b5de664",
+      "draft_finished": true
+    },
+    {
+      "chapter": 106,
+      "title": "第一百零六章 被拒绝的新增",
+      "path": "volumes/11-after-ceasefire/ch106.md",
+      "hanzi": 8375,
+      "sha256": "491a2a29350fac05fdf8ac5b20967ca8c77fe7a923dc21d25d3e675289586ae3",
+      "draft_finished": true
+    },
+    {
+      "chapter": 107,
+      "title": "第一百零七章 捕获链",
+      "path": "volumes/11-after-ceasefire/ch107.md",
+      "hanzi": 9411,
+      "sha256": "b57b9a10cb6bd790affc13cdca291f85e0fcbbbcb756942e7c60fb1cc387b55d",
+      "draft_finished": true
+    },
+    {
+      "chapter": 108,
+      "title": "第一百零八章 新的续弧",
+      "path": "volumes/11-after-ceasefire/ch108.md",
+      "hanzi": 9373,
+      "sha256": "478aed86e14bc68cd69d4f5021a899877de1d4f5d9fa7aeb900ae600ba921b74",
+      "draft_finished": true
+    },
+    {
+      "chapter": 109,
+      "title": "第一百零九章 第二束回传",
+      "path": "volumes/11-after-ceasefire/ch109.md",
+      "hanzi": 3674,
+      "sha256": "841dd4b57be8016726697601ac0a5245f06e5e128db9954b38d8c9ff8f4d511a",
       "draft_finished": false
     },
     {

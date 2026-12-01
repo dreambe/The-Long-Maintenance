@@ -16,5 +16,20 @@
     "sha256": "50852709be8cd703e3235cd96ad16b82848c35fa81993c6c09406dd07e161d77",
     "stage": "author_draft_complete",
     "body_han": 11156
+  },
+  "036": {
+    "sha256": "a1d77b3c32286d10b8eaea05655ce8596951d84a35473374828c5b713aeee14b",
+    "stage": "author_draft_complete",
+    "body_han": 8105
+  },
+  "037": {
+    "sha256": "9faa1f752fe5cffdce8c07ddd2f9d1096ed537ca0dfe91efc3e27b674ee35c97",
+    "stage": "author_draft_complete",
+    "body_han": 8194
+  },
+  "026": {
+    "sha256": "7f08aff5d00fa5f8027e58281284262af3b4480da877736d101bcade409e09fa",
+    "stage": "author_draft_complete",
+    "root_fix": "strip scene separator trailing space; content and Han count unchanged"
   }
 }

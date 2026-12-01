@@ -31,13 +31,13 @@ def collect():
         digest = hashlib.sha256(text.encode()).hexdigest()
         title = next((line[2:].strip() for line in text.splitlines()
                       if line.startswith("# ")), path.stem)
-        receipt_path = path.parent / "AUTHOR_STATUS.json"
-        receipts = json.loads(receipt_path.read_text()) if receipt_path.exists() else {}
-        receipt = receipts.get(f"{number:03d}", {})
-        author_finished = (receipt.get("status") == "draft_complete"
-                           and receipt.get("sha256") == digest
-                           and receipt.get("body_han") == hanzi(body)
-                           and hanzi(body) > 0 and "人类" not in body)
+        receipt_candidates = [json.loads(receipt_path.read_text()).get(f"{number:03d}", {})
+                              for receipt_path in sorted(path.parent.glob("AUTHOR_STATUS*.json"))]
+        author_finished = any(receipt.get("status") == "draft_complete"
+                              and receipt.get("sha256") == digest
+                              and receipt.get("body_han") == hanzi(body)
+                              and hanzi(body) > 0 and "人类" not in body
+                              for receipt in receipt_candidates)
         item = {"chapter":number, "title":title,
                 "path":str(path.relative_to(ROOT)), "hanzi":hanzi(body),
                 "sha256":digest,
